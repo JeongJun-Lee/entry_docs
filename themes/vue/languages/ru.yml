@@ -1,7 +1,5 @@
 site_description: "Entry Docs — вики для пользователей Entry"
 menu:
-  entryjs: Разработка
-  guide: Оборудование
   user: Вики
   language: Выбор языка
 search:
@@ -9,7 +7,6 @@ search:
   recent: Недавние запросы
   remove_recent: "Удалить недавний запрос «{term}»"
   suggestions: Популярные запросы
-  shortcuts: Быстрые ссылки
 untranslated: Страница на корейском языке
 unofficial_notice: "Это не официальный сайт Entry, а изменённая и переведённая копия вики Entry."
 # 키는 문서의 category 값(한국어)이다
@@ -18,3 +15,7 @@ category:
   화면의 구성 요소: Элементы экрана
   블록: Блоки
   팝업: Всплывающие окна
+# Pagefind 의 러시아어 문구 중 결과 수에 따라 어형이 틀리는 것("2 результатов")만 바꾼다
+pagefind:
+  many_results: "По запросу «[SEARCH_TERM]» найдено результатов: [COUNT]"
+  one_result: "По запросу «[SEARCH_TERM]» найден [COUNT] результат"

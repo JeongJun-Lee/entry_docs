@@ -226,8 +226,7 @@
 .search-panel li {
     margin: 0;
 }
-.search-panel h2.search-panel-title,
-.search-panel h3.search-shortcut-title {
+.search-panel h2.search-panel-title {
     margin: 0;
     padding: 0;
     border: 0;
@@ -247,8 +246,7 @@
     -webkit-appearance: none;
     appearance: none;
 }
-.search-panel button:focus-visible,
-.search-panel a:focus-visible {
+.search-panel button:focus-visible {
     outline: 2px solid #42b983;
     outline-offset: 1px;
 }
@@ -340,39 +338,6 @@
 .search-chip:hover {
     background: #e9eded;
     color: #2c3e50;
-}
-
-/* 가이드 바로가기: 가이드마다 한 칸, 좁은 화면에선 한 줄에 하나 */
-.search-shortcuts {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 16px;
-}
-.search-panel h3.search-shortcut-title {
-    margin-bottom: 4px;
-    font-size: 13px;
-    font-weight: 600;
-    line-height: 20px;
-    color: #2c3e50;
-}
-.search-shortcut-link {
-    display: block;
-    padding: 3px 0;
-    font-size: 14px;
-    line-height: 20px;
-    color: #34495e;
-    text-decoration: none;
-    word-break: keep-all;
-    border-radius: 3px;
-}
-.search-shortcut-link:hover {
-    color: #42b983;
-}
-@media screen and (max-width: 640px) {
-    .search-shortcuts {
-        grid-template-columns: 1fr;
-        gap: 12px;
-    }
 }
 
 /* 헤더가 좁아지는 폭에선 키캡을 숨긴다 */

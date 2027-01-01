@@ -5,20 +5,6 @@
   var strings = pagefindStrings();
   var lang = pageLang(page.path);
   var suggestions = (searchConfig.suggestions || {})[lang] || [];
-  var shortcutCount = searchConfig.shortcut_count || 3;
-  var shortcutGroups = (searchConfig.shortcuts || []).map(function (group) {
-    var picked = [];
-    // 사이드바(partials/toc.ejs)와 같은 카테고리·정렬 순서로 앞에서부터 고른다
-    (theme.sidebar_categories || []).some(function (category) {
-      site.pages.find({ type: group.type, category: category }).sort('order date source').each(function (source) {
-        if (pageLang(source.path) !== defaultLang()) return;
-        var p = translation(source.path, lang);
-        if (p && picked.length < shortcutCount) picked.push(p);
-      });
-      return picked.length >= shortcutCount;
-    });
-    return { title: __(group.title), pages: picked };
-  }).filter(function (group) { return group.pages.length; });
 %>
 <% if (strings) { %><template data-pagefind-strings="<%= JSON.stringify(strings) %>"><% } %>
 <pagefind-modal>
@@ -39,23 +25,6 @@
           <li><button type="button" class="search-chip" data-search-term="<%= term %>"><%= term %></button></li>
           <% }) %>
         </ul>
-      </section>
-      <% } %>
-      <% if (shortcutGroups.length) { %>
-      <section class="search-panel-section">
-        <h2 class="search-panel-title"><%= __('search.shortcuts') %></h2>
-        <div class="search-shortcuts">
-          <% shortcutGroups.forEach(function (group) { %>
-          <div class="search-shortcut-group">
-            <h3 class="search-shortcut-title"><%= group.title %></h3>
-            <ul class="search-shortcut-list">
-              <% group.pages.forEach(function (p) { %>
-              <li><a class="search-shortcut-link" href="<%- url_for(p.path) %>"><%= p.title %></a></li>
-              <% }) %>
-            </ul>
-          </div>
-          <% }) %>
-        </div>
       </section>
       <% } %>
     </div>

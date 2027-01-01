@@ -1,8 +1,6 @@
 # 2016년 라틴 표기(Á, Ǵ, Í/ı, Ń, Ó, Ú, Sh, Ch)를 쓴다
 site_description: "Entry Docs — Entry paydalanıwshıları ushın viki"
 menu:
-  entryjs: Dástúrlew
-  guide: Qurılmalar
   user: Viki
   language: Tildi tańlaw
 search:
@@ -10,7 +8,6 @@ search:
   recent: Sońǵı izlewler
   remove_recent: "«{term}» izlewin óshiriw"
   suggestions: Usınıs etilgen izlewler
-  shortcuts: Tez siltemeler
 untranslated: Koreys tilindegi bet
 unofficial_notice: "Bul Entry rásmiy saytı emes, al Entry vikisi tiykarında ózgertilgen hám awdarılǵan nusqa."
 # 키는 문서의 category 값(한국어)이다

@@ -1,5 +1,5 @@
 /*
- * 검색 모달에서 검색어를 넣기 전에 보여 주는 패널(최근 검색어·추천 검색어·가이드 바로가기).
+ * 검색 모달에서 검색어를 넣기 전에 보여 주는 패널(최근 검색어·추천 검색어).
  * 마크업은 layout/partials/search_modal.ejs, 목록 설정은 themes/vue/_config.yml 의 search 에 있다.
  * pagefind-component-ui.js 다음에 module 로 불러야 window.PagefindComponents 를 쓸 수 있다.
  */

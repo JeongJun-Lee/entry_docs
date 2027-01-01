@@ -1,8 +1,6 @@
 # 2026년 개정 라틴 표기(Ö, Ğ, Ş, Ç)를 쓴다
 site_description: "Entry Docs — Entry foydalanuvçilari uçun viki"
 menu:
-  entryjs: Dasturlaş
-  guide: Qurilmalar
   user: Viki
   language: Tilni tanlaş
 search:
@@ -10,7 +8,6 @@ search:
   recent: Sönggi qidiruvlar
   remove_recent: "«{term}» qidiruvini öçiriş"
   suggestions: Tavsiya etilgan qidiruvlar
-  shortcuts: Tezkor havolalar
 untranslated: Koreys tilidagi sahifa
 unofficial_notice: "Bu Entry rasmiy sayti emas, balki Entry vikisi asosida özgartirilgan va tarjima qilingan nusxadir."
 # 키는 문서의 category 값(한국어)이다
