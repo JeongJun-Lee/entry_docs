@@ -15,7 +15,7 @@ Tórt algoritmniń barlıǵında úyretiw tártibi birdey. Bul jerde kNN modeli 
 
 #### Úyretiwden aldın: keste qosıw
 
-Sanlı model joybarǵa qosılǵan **keste** tiykarında úyretiledi. Aldın «Data tahlili» blokları bóliminde [Вызовать таблицу] (keste shaqırıw) túymesin, soń [Jadval qo'shish] (keste qosıw) túymesin basıp, úyretiw ushın kerekli kesteni qosıń.
+Sanlı model joybarǵa qosılǵan **keste** tiykarında úyretiledi. Aldın «Maǵlıwmat analizi» blokları bóliminde [Keste shaqırıw] túymesin, soń [Keste qosıw] túymesin basıp, úyretiw ushın kerekli kesteni qosıń.
 
 ![Maǵlıwmatlardı analizlew bóliminde aldın keste shaqırıw, soń keste qosıw túymesi basılıwı súwreti](images/offline-model/concept-data-menu.png)
 

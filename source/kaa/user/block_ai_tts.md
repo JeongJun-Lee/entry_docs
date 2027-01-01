@@ -42,7 +42,7 @@ Dawıs túrin, oqıw tezligin hám dawıs biyikligin belgileydi.
 
 Ashılatuǵın dizimlerdi (<img src="images/icon/dropdown-ai.png" style="zoom:50%;" />) basıp, dawıs túri, oqıw tezligi hám dawıs biyikligin tańlaw múmkin.
 + **Dawıs (birinshi dizim)**
-  + `Hayal`, `Erkek`, `mehriban`, `jaǵımlı`, `jańǵırıqlı`, `oyınshı`, `súykimli`, `jadıgóy`, `jın`, `pıshıqsha`, `kúshik`
+  + `Hayal`, `Erkek`, `mehriban`, `jaǵımlı`, `jańǵırıqlı`, `oyınshı`, `súykimli`, `Jadıger`, `Shaytan`, `Pıshıqsha`, `Kúshik`
 + **Oqıw tezligi (ekinshi dizim)**
   + `júdá áste`, `áste`, `ortasha`, `tez`, `júdá tez`
 + **Dawıs biyikligi (úshinshi dizim)**

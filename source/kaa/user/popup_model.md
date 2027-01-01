@@ -7,11 +7,11 @@ category: "팝업"
 order: 45
 ---
 
-## JI modelin úyretiw aynası
+## «JI modelin úyretiw» aynası
 
 <img src="images/offline-model/menu-train-model.png" alt="JI blokları bólimindegi JI modelin úyretiw túymesi" width="560" />
 
-JI blokları bóliminde «SI modelini o'qitish» (JI modelin úyretiw) túymesin bassańız, «SI úyreniw modelin tańlań» aynası ashıladı.
+JI blokları bóliminde «JI modelin úyretiw» túymesin bassańız, «JI úyreniw modelin tańlań» aynası ashıladı.
 Jańa model úyretseńiz yamasa aldın úyretilgen modeldi qollansańız, usı modeldiń blokları bloklar bóliminde payda boladı.
 
 + Offlayn Entry’de modeldi **internetsiz hám sistemaǵa kirmesten** úyretiw múmkin. Úyretiw ózińizdiń kompyuterińizde orınlanadı, kirgizilgen maǵlıwmatlar hám úyretilgen model serverge jiberilmeydi.
@@ -44,7 +44,7 @@ Tómendegi model túrlerin úyretiw múmkin.
     Kestedegi sanlı maǵlıwmatlardı belgilengen sandaǵı (K dana) toparǵa ajıratatuǵın modeldi úyretedi.
 
 
-### ② «Загрузить файлы» (fayl júklew) bólimi
+### ② «Fayl júklew» bólimi
 
 ![«Fayl júklew» bólimi](images/offline-model/upload.png)
 

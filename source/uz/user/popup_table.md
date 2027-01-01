@@ -138,7 +138,7 @@ Yaratilgan diagrammani bossangiz, u diagramma maydonida körsatiladi.
   Bir neçta xususiyat orasidagi boğliqliklarni tahlil qilişga qulay.  
   Seriya uçun ikkita yoki undan köp xususiyat tanlansa, nuqtali diagrammalar yonma-yon va ustma-ust joylaşgan matritsa çiziladi.  
   Seriya uçun faqat sonlardan iborat xususiyatlarni tanlaş mumkin.  
-  Odatda «Barça nuqtalarni körsatiş» rejimi yoqilgan. «Koeffitsient» rejimi tanlansa, diagonalning yuqori öng tomonidagi diagrammalarda nuqtalar örniga xususiyatlar orasidagi korrelyatsiya koeffitsienti körsatiladi. 
+  Odatda «Barça nuqtalarni körsatiş» rejimi yoqilgan. «Korrelyatsiya koeffitsienti» rejimi tanlansa, diagonalning yuqori öng tomonidagi diagrammalarda nuqtalar örniga xususiyatlar orasidagi korrelyatsiya koeffitsienti körsatiladi. 
 
 - **Gistogramma**
   

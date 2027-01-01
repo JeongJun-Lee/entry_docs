@@ -22,7 +22,7 @@ Model úyretilgennen keyin oǵan úyretiwde paydalanılmaǵan jańa maǵlıwmat 
 
 Barlıq modellerdi úyretiw procesi bir-birine uqsaydı.
 
-1. Jasalma intellekt blokları bóliminde [SI modelini o'qitish] túymesin basıp, modeldi tańlań.
+1. Jasalma intellekt blokları bóliminde [JI modelin úyretiw] túymesin basıp, modeldi tańlań.
 2. Model úyrenetuǵın maǵlıwmatlardı kirgiziń.
 3. Úyretiw túymesin basıń hám process tamamlanıwın kútiń.
 4. Jańa maǵlıwmat kirgizip, nátiyjeni tekseriń.

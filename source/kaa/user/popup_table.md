@@ -7,19 +7,19 @@ category: "팝업"
 order: 44
 ---
 
-## Keste shaqırıw aynası
+## «Keste shaqırıw» aynası
 
 <img src="images/popup/button-load-table.png" alt="button-load-table" style="zoom:40%;" />
 
 
-«Data tahlili» (maǵlıwmatlardı analizlew) blokları bóliminde «Вызовать таблицу» (keste shaqırıw) túymesin bassańız, usı ayna ashıladı.  
-Joybarda paydalanbaqshı bolǵan kestelerdi qosıp, joqarı oń múyeshtegi «Qo'llash» (qollanıw) túymesin bassańız, maǵlıwmatlardı analizlew blokları bloklar bóliminde payda boladı.
+«Maǵlıwmat analizi» blokları bóliminde «Keste shaqırıw» túymesin bassańız, usı ayna ashıladı.  
+Joybarda paydalanbaqshı bolǵan kestelerdi qosıp, joqarı oń múyeshtegi «Qollanıw» túymesin bassańız, maǵlıwmatlardı analizlew blokları bloklar bóliminde payda boladı.
 
 
 **Kesteler dizimi**
 
 Bul jerde joybarda paydalanılatuǵın kesteler basqarıladı: olardı qosıw yamasa óshiriw múmkin.
-Kerekli kesteni dizimge «Jadval qo'shish» (keste qosıw) túymesi arqalı qosasız.
+Kerekli kesteni dizimge «Keste qosıw» túymesi arqalı qosasız.
 
 
 
@@ -44,7 +44,7 @@ Orın tar ma? «◀︎» túymesin basıp kesteler dizimin jıynasańız, bul ma
 
 
 
-### ① «Таблица» (keste) bólimi
+### ① «Keste» bólimi
 
 Keste maǵlıwmatları redaktorlanatuǵın bólim.
 Keste — **qatarlar** hám **baǵanalar** hámde olar kesilisken jerdegi maǵlıwmatlardan (**keteklerden**) ibarat. 
@@ -81,7 +81,7 @@ Bólek maǵlıwmatlar usınday keste formasına keltirilse, olardan mánili info
 
 
 
-### ② «Диаграмма» (diagramma) bólimi
+### ② «Diagramma» bólimi
 
 Keste ushın diagrammalar qosılatuǵın hám redaktorlanatuǵın bólim.  
 **Diagramma** (yamasa «grafik») maǵlıwmatlar arasındaǵı baylanıstı súwret penen ańlatıp, olardı bir qarawda túsiniwge járdem beredi.  
@@ -138,7 +138,7 @@ Jaratılǵan diagrammanı bassańız, ol diagramma maydanında kórsetiledi.
   Bir neshe qásiyet arasındaǵı baylanıslardı analizlewge qolaylı.  
   Seriya ushın eki yamasa onnan kóp qásiyet tańlansa, noqatlı diagrammalar qatar-qatar jaylasqan matrica sızıladı.  
   Seriya ushın tek sanlardan ibarat qásiyetlerdi tańlaw múmkin.  
-  Ádette barlıq noqatlardı kórsetiw rejimi qosılǵan. Korrelyaciya koeffitsienti rejimi tańlansa, diagonaldıń joqarı oń tárepindegi diagrammalarda noqatlar ornına qásiyetler arasındaǵı korrelyaciya koeffitsienti kórsetiledi. 
+  Ádette «Barlıq noqatlardı kórsetiw» rejimi qosılǵan. «Korrelyaciya koeffitsienti» rejimi tańlansa, diagonaldıń joqarı oń tárepindegi diagrammalarda noqatlar ornına qásiyetler arasındaǵı korrelyaciya koeffitsienti kórsetiledi. 
 
 - **Gistogramma**
   
@@ -147,11 +147,11 @@ Jaratılǵan diagrammanı bassańız, ol diagramma maydanında kórsetiledi.
 Maǵlıwmatlar qanday bólistirilgenin biliwge qolaylı.  
 Seriya ushın qásiyet tańlansa, gistogramma sızıladı.  
 Seriya ushın tek sanlardan ibarat qásiyetlerdi tańlaw múmkin.  
-Aralıqlar sanı ózgertilse, aralıq keńligi avtomat túrde anıqlanadı. 
-Aralıq shegarası ushın «shepten jabıq» yamasa «ońnan jabıq» túrin tańlaw múmkin.  
+«Aralıqlar sanı» ózgertilse, «Aralıq keńligi» avtomat túrde anıqlanadı. 
+«Aralıq shegarası» ushın «Shepten jabıq» yamasa «Ońnan jabıq» túrin tańlaw múmkin.  
 Tıshqanshanı baǵana ústine alıp barsańız, usı aralıq maǵlıwmatları kórsetilgen aynasha shıǵadı.
 
-### ③ «Панель приборов» (maǵlıwmat) bólimi
+### ③ «Maǵlıwmat» bólimi
 
 ![load-table-info](images/popup/load-table-info.png)
 
@@ -169,23 +169,23 @@ Keste haqqındaǵı tiykarǵı maǵlıwmatlar kórsetiletuǵın bólim.
 
 
 
-## Keste qosıw aynası
+## «Keste qosıw» aynası
 
 <img src="images/popup/button-add-table.png" alt="button-add-table" style="zoom:40%;" />
 
-Keste shaqırıw aynasında «Jadval qo'shish» (keste qosıw) túymesin bassańız, usı ayna ashıladı.
+«Keste shaqırıw» aynasında «Keste qosıw» túymesin bassańız, usı ayna ashıladı.
 
 
-### ① «Выбрать таблицу» (keste tańlaw) bólimi
+### ① «Keste tańlaw» bólimi
 
 Bular Entry aldınnan tayarlap qoyǵan kesteler. Olar offlayn Entry ishinde saqlanadı, sonlıqtan internetsiz de isleydi. Dizim interfeys tiline qaray ayırıladı.  
-Kesteni tańlań hám tómendegi «Qo'shish» (qosıw) túymesin basıp, onı kesteler dizimine qosıń.  
+Kesteni tańlań hám tómendegi «Qosıw» túymesin basıp, onı kesteler dizimine qosıń.  
 Kók reńli jazıwdı (<span style="color:blue">gipersiltemeni</span>) bassańız, usı kesteden paydalanǵan úlgi joybar yamasa siltemeni kóresiz. Siltemeni ashıw ushın internet kerek.
 
 Tayar kesteńiz bolmasa da, usı kestelerden birin tańlap, birden maǵlıwmatlardı analizlewdi baslaw múmkin.
 
 
-### ② «Загрузить файлы» (fayl júklew) bólimi
+### ② «Fayl júklew» bólimi
 
 Excel (XLS, XLSX) yamasa CSV faylın júklep te keste qosıw múmkin.  
 Aldın dúzgen kesteńiz yamasa ashıq maǵlıwmatlar (mısalı, mámleketlik ashıq maǵlıwmatlar) kestesi bolsa, onı fayl retinde júklep, joybarda paydalanıń.
@@ -195,7 +195,7 @@ Dıqqat: Excel formulaları esaplanbaydı, formula teksti ózgerissiz kórsetile
 Fayl kólemi 10 MB tan aspawı kerek. Excel faylında bir neshe bet bolsa, tek birinshisi alınadı. CSV faylı UTF-8 kodirovkasında saqlansa, háripler buzılmaydı.
 
 
-### ③ «Yangi jadval» (jańa keste) bólimi
+### ③ «Jańa keste» bólimi
 
 Entry’de maǵlıwmatlardı ózińiz kirgizip te keste jaratıw múmkin.
 Bul bólimde «Qosıw» túymesin bassańız, 30 qatar hám 10 baǵanalı jańa bos keste jaratıladı. 

@@ -42,7 +42,7 @@ Ovoz turini, öqiş tezligini va ovoz balandligini belgilaydi.
 
 Oçiladigan röyxatlarni (<img src="images/icon/dropdown-ai.png" style="zoom:50%;" />) bosib, ovoz turi, öqiş tezligi va ovoz balandligini tanlaş mumkin.
 + **Ovoz (birinçi röyxat)**
-  + `Ayol`, `Erkak`, `Muloyim`, `Şirin`, `Aks sado`, `Erkatoy`, `Quvonoq`, `jodugar`, `iblis`, `muşukça`, `kuçukça`
+  + `Ayol`, `Erkak`, `Muloyim`, `Şirin`, `Aks sado`, `Erkatoy`, `Quvonoq`, `Jodugar`, `Iblis`, `Muşukça`, `Kuçukça`
 + **Öqiş tezligi (ikkinçi röyxat)**
   + `juda sekin`, `sekin`, `oddiy`, `tez`, `juda tez`
 + **Ovoz balandligi (uçinçi röyxat)**

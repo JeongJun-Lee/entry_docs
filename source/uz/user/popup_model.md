@@ -44,7 +44,7 @@ Quyidagi model turlarini örgatiş mumkin.
     Jadvaldagi sonli ma’lumotlarni belgilangan sondagi (K ta) guruhga ajratadigan modelni örgatadi.
 
 
-### ② «Yuklab qöyiş» bölimi
+### ② «Fayl yuklaş» bölimi
 
 ![«Fayl yuklaş» bölimi](images/offline-model/upload.png)
 
