@@ -17,7 +17,7 @@ Sun’iy intellekt tana qismlarining joylaşuvini qanday tanişini oson sinab k�
 + Kamera ulangan bölsa-yu, blok işlamasa yoki video körinmasa, kompyuterning maxfiylik sozlamalarida kameradan foydalanişga ruxsat berilganini hamda kamera boşqa dasturda band emasligini tekşiring.
 
 Odamni taniş bloklari taniydigan tana qismlari quyidagiça.
-+ `burun`, `çap köz içki uçi`, `çap közi`, `çap köz taşqi uçi`, `öng köz içki uçi`, `öng közi`, `öng köz taşqi uçi`, `çap quloği`, `öng quloği`, `oğiz çap uçi`, `oğiz öng uçi`, `çap yelkasi`, `öng yelkasi`, `çap tirsagi`, `öng tirsagi`, `çap bilagi`, `öng bilagi`, `çap jimildoği`, `öng jimildoği`, `çap körsatgiç barmoği`, `öng körsatgiç barmoği`, `çap boş barmoği`, `öng boş barmoği`, `çap dumbasi`, `öng dumbasi`, `çap tizzasi`, `öng tizzasi`, `çap töpiği`, `öng töpiği`, `çap tovoni`, `öng tovoni`, `çap oyoq uçi`, `öng oyoq uçi`
++ `burni`, `çap köz içki uçi`, `çap közi`, `çap köz taşqi uçi`, `öng köz içki uçi`, `öng közi`, `öng köz taşqi uçi`, `çap quloği`, `öng quloği`, `oğiz çap uçi`, `oğiz öng uçi`, `çap yelkasi`, `öng yelkasi`, `çap tirsagi`, `öng tirsagi`, `çap bilagi`, `öng bilagi`, `çap jimjiloği`, `öng jimjiloği`, `çap körsatkiç barmoği`, `öng körsatkiç barmoği`, `çap boş barmoği`, `öng boş barmoği`, `çap dumbasi`, `öng dumbasi`, `çap tizzasi`, `öng tizzasi`, `çap töpiği`, `öng töpiği`, `çap tovoni`, `öng tovoni`, `çap oyoq uçi`, `öng oyoq uçi`
 
 
 
@@ -48,7 +48,7 @@ Qurilmaga kamera ulangan bölsa rost, aks holda yolğon qiymat beradigan blok.
 
 
 
-## 4. Video ekranni `[gorizontal]` ga ögiriş
+## 4. Video ekranni `[gorizontal]` böyiça ögiriş
 
 ![block-ai-video](images/block-ai-video-04.png)
 
@@ -60,7 +60,7 @@ Oçiladigan röyxatni (<img src="images/icon/dropdown-ai.png" style="zoom:50%;" 
 
 
 
-## 5. Videoning tiniqligini `(0)` ga sozlaş
+## 5. Video şaffofligini `(0)` ga sozlaş
 
 ![block-ai-video](images/block-ai-video-05.png)
 
@@ -70,7 +70,7 @@ Bu blok işlatilmasa, şaffoflik darajasi odatda 50% böladi.
 
 
 
-## 6. `[Özi]` da tanigan `[harakat]` ning qiymati
+## 6. `[Özi]` da tanilgan `[harakat]` ning qiymati
 
 ![block-ai-video](images/block-ai-video-06.png)
 
@@ -79,7 +79,7 @@ Video ekranda obyekt yoki bajariliş ekrani sezgan harakat darajasini qaytaradig
 Oçiladigan röyxatlarni (<img src="images/icon/dropdown-ai.png" style="zoom:50%;" />) bosib, harakat qayerda sezilişini va qaysi qiymat olinişini tanlaş mumkin.
 + **Harakat seziladigan joy (birinçi röyxat)**
   + `Özi` : harakatni şu obyekt ustida sezadi.  
-  + `Video ekran` : harakatni kamera olayotgan butun ekranda sezadi.
+  + `Ekran` : harakatni kamera olayotgan butun ekranda sezadi.
 + **Olinadigan qiymat (ikkinçi röyxat)**
   + `harakat` : harakat kiçik va sekin bölsa 0 ga yaqin, katta va köp bölsa katta son qaytadi.
   + `x yönaliş` : öngga harakat qilganda musbat tomonga, çapga harakat qilganda manfiy tomonga ortib boradigan son qaytadi.
@@ -133,7 +133,7 @@ Odamni taniş boşlanmagan bölsa, har doim yolğon qiymat beradi.
 
 
 
-## 11. Tanilgan odamning soni
+## 11. Tanilgan odamlar soni
 
 ![block-ai-human](images/block-ai-human-05.png)
 
@@ -143,7 +143,7 @@ Köpi bilan 4 ta odamni taniş mumkin.
 
 
 
-## 12. `[1]`-odamning `[burun]` ga joylaştiriş
+## 12. `[1]`-odamning `[burni]` ga joylaştiriş
 
 ![block-ai-human](images/block-ai-human-06.png)
 
@@ -153,7 +153,7 @@ Oçiladigan röyxatlarni (<img src="images/icon/dropdown-ai.png" style="zoom:50%
 
 
 
-## 13. `(2)` soniya davomida `[1]`-odamning `[burun]` ga joylaştiriş
+## 13. `(2)` soniya davomida `[1]`-odamning `[burni]` ga joylaştiriş
 
 ![block-ai-human](images/block-ai-human-07.png)
 
@@ -163,7 +163,7 @@ Oçiladigan röyxatlarni (<img src="images/icon/dropdown-ai.png" style="zoom:50%
 
 
 
-## 14. `[1]`-odamning `[burun]` ni `[x]` qiymati
+## 14. `[1]`-odamning `[burni]` ning `[x]` qiymati
 
 ![block-ai-human](images/block-ai-human-08.png)
 

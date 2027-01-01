@@ -17,7 +17,7 @@ Sun’iy intellekt yuz qismlarining joylaşuvini hamda yuz ifodasi va boşqa bel
 + Kamera ulangan bölsa-yu, blok işlamasa yoki video körinmasa, kompyuterning maxfiylik sozlamalarida kameradan foydalanişga ruxsat berilganini hamda kamera boşqa dasturda band emasligini tekşiring.
 
 Yuzni taniş bloklari taniydigan yuz qismlari quyidagiça.
-  + `çap közi`, `öng közi`, `buruni`, `oğiz çap uçi`, `oğiz öng uçi`, `tepa labi`, `past labi`
+  + `çap közi`, `öng közi`, `burni`, `oğiz çap uçi`, `oğiz öng uçi`, `tepa labi`, `past labi`
 
 
 
@@ -48,7 +48,7 @@ Qurilmaga kamera ulangan bölsa rost, aks holda yolğon qiymat beradigan blok.
 
 
 
-## 4. Video ekranni `[gorizontal]` ga ögiriş
+## 4. Video ekranni `[gorizontal]` böyiça ögiriş
 
 ![block-ai-video](images/block-ai-video-04.png)
 
@@ -60,7 +60,7 @@ Oçiladigan röyxatni (<img src="images/icon/dropdown-ai.png" style="zoom:50%;" 
 
 
 
-## 5. Videoning tiniqligini `(0)` ga sozlaş
+## 5. Video şaffofligini `(0)` ga sozlaş
 
 ![block-ai-video](images/block-ai-video-05.png)
 
@@ -70,7 +70,7 @@ Bu blok işlatilmasa, şaffoflik darajasi odatda 50% böladi.
 
 
 
-## 6. `[Özi]` da tanigan `[harakat]` ning qiymati
+## 6. `[Özi]` da tanilgan `[harakat]` ning qiymati
 
 ![block-ai-video](images/block-ai-video-06.png)
 
@@ -79,7 +79,7 @@ Video ekranda obyekt yoki bajariliş ekrani sezgan harakat darajasini qaytaradig
 Oçiladigan röyxatlarni (<img src="images/icon/dropdown-ai.png" style="zoom:50%;" />) bosib, harakat qayerda sezilişini va qaysi qiymat olinişini tanlaş mumkin.
 + **Harakat seziladigan joy (birinçi röyxat)**
   + `Özi` : harakatni şu obyekt ustida sezadi.  
-  + `Video ekran` : harakatni kamera olayotgan butun ekranda sezadi.
+  + `Ekran` : harakatni kamera olayotgan butun ekranda sezadi.
 + **Olinadigan qiymat (ikkinçi röyxat)**
   + `harakat` : harakat kiçik va sekin bölsa 0 ga yaqin, katta va köp bölsa katta son qaytadi.
   + `x yönaliş` : öngga harakat qilganda musbat tomonga, çapga harakat qilganda manfiy tomonga ortib boradigan son qaytadi.
@@ -132,7 +132,7 @@ Yuz tanilgan bölsa rost, aks holda yolğon qiymat beradigan blok.
 Yuzni taniş boşlanmagan bölsa, har doim yolğon qiymat beradi.
 
 
-## 11. Tanilgan yuzni soni
+## 11. Tanilgan yuzlar soni
 
 ![block-ai-face](images/block-ai-face-05.png)
 
@@ -177,7 +177,7 @@ Yuzning yoşini kiritilgan yoş bilan solişturiş natijasi töğri bölsa rost,
 
 
 
-## 16. `[1]`-yuzning kayfiyati `[Jahlli]` mi?
+## 16. `[1]`-yuzning kayfiyati `[Ğazablangan]` mi?
 
 ![block-ai-face](images/block-ai-face-10.png)
 
@@ -185,7 +185,7 @@ Yuzning kayfiyati tanlangan kayfiyat bilan bir xil bölsa rost, aks holda yolğo
 
 + **Tanlaş mumkin bölgan kayfiyatlar**
 
-  + `Jahlli`, `Yoqimsiz`, `Qörqinçli`, `Baxtli`, `Oddiy`, `Xafa`, `Hayron`
+  + `Ğazablangan`, `Jirkangan`, `Qörqqan`, `Baxtli`, `Oddiy`, `Xafa`, `Hayron`
 
 
 ## 17. `[1]`-odamning yuz içidagi `[çap közi]` ning `[x]` qiymati

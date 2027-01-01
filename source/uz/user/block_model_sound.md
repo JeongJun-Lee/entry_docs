@@ -74,7 +74,7 @@ Natija yoqsa, öng yuqoridagi tugmalar orqali modeldan foydalaniş yoki uni saql
 
 Örgatgandan keyin ma’lumotlar özgartirilsa, ikkala tugma yana faolsiz böladi. Özgartirilgan ma’lumotlar bilan yana bir marta örgating.
 
-## 1. Öqitilgan model orqali tasniflaş
+## 1. Örgatilgan model orqali tasniflaş
 
 ![block-ai-model-01](images/block-ai-model-01.png)
 
@@ -96,7 +96,7 @@ Kiritilgan ma’lumotni örgatilgan model tasniflagan natijani qaytaradigan qiym
 
 Kiritilgan ma’lumotga eng öxşaş toifa nomini qaytaradi. Agar ma’lumot kiritilmagan bölsa, heç narsa qaytmaydi.
 
-## 3. `[sinf]` ning işonçliligi
+## 3. `[toifa]` ning işonçliligi
 
 ![block-ai-model-04](images/block-ai-model-04.png)
 
@@ -106,7 +106,7 @@ Ma’lumot kiritilmagan bölsa, 0 qaytariladi.
 
 Oçiladigan röyxatni (<img src="images/icon/dropdown-ai.png" style="zoom:50%;" />) bosib, işonçliligi olinadigan toifani tanlaş mumkin.
 
-## 4. Tasnif natijasi `[sinf]` mi?
+## 4. Tasnif natijasi `[toifa]` mi?
 
 ![block-ai-model-05](images/block-ai-model-05.png)
 

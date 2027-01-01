@@ -147,8 +147,8 @@ Yaratilgan diagrammani bossangiz, u diagramma maydonida körsatiladi.
 Ma’lumotlar qanday taqsimlanganini bilişga qulay.  
 Seriya uçun xususiyat tanlansa, gistogramma çiziladi.  
 Seriya uçun faqat sonlardan iborat xususiyatlarni tanlaş mumkin.  
-«Toifalar soni» özgartirilsa, «Toifa kengligi» avtomatik aniqlanadi. 
-«Toifa çegarasi» uçun «Çap yopiq» yoki «Öng yopiq»ni tanlaş mumkin.  
+«Oraliqlar soni» özgartirilsa, «Oraliq kengligi» avtomatik aniqlanadi. 
+«Oraliq çegarasi» uçun «Çap yopiq» yoki «Öng yopiq»ni tanlaş mumkin.  
 Siçqonçani ustunça ustiga olib borsangiz, şu oraliq ma’lumotlari körsatilgan oynaça çiqadi.
 
 ### ③ «Ma’lumot» bölimi

@@ -25,7 +25,7 @@ Qölni taniş bloklari taniydigan qöl qismlari quyidagiça.
     + `uçi`, `birinçi böğini`, `ikkinçi böğini`
   + `nomsiz barmoği`, 
     + `uçi`, `birinçi böğini`, `ikkinçi böğini`
-  + `jimjildoq barmoği`, 
+  + `jimjiloği`, 
     + `uçi`, `birinçi böğini`, `ikkinçi böğini`
   + `bilak`
 
@@ -58,7 +58,7 @@ Qurilmaga kamera ulangan bölsa rost, aks holda yolğon qiymat beradigan blok.
 
 
 
-## 4. Video ekranni `[gorizontal]` ga ögiriş
+## 4. Video ekranni `[gorizontal]` böyiça ögiriş
 
 ![block-ai-video](images/block-ai-video-04.png)
 
@@ -70,7 +70,7 @@ Oçiladigan röyxatni (<img src="images/icon/dropdown-ai.png" style="zoom:50%;" 
 
 
 
-## 5. Videoning tiniqligini `(0)` ga sozlaş
+## 5. Video şaffofligini `(0)` ga sozlaş
 
 ![block-ai-video](images/block-ai-video-05.png)
 
@@ -80,7 +80,7 @@ Bu blok işlatilmasa, şaffoflik darajasi odatda 50% böladi.
 
 
 
-## 6. `[Özi]` da tanigan `[harakat]` ning qiymati
+## 6. `[Özi]` da tanilgan `[harakat]` ning qiymati
 
 ![block-ai-video](images/block-ai-video-06.png)
 
@@ -89,7 +89,7 @@ Video ekranda obyekt yoki bajariliş ekrani sezgan harakat darajasini qaytaradig
 Oçiladigan röyxatlarni (<img src="images/icon/dropdown-ai.png" style="zoom:50%;" />) bosib, harakat qayerda sezilişini va qaysi qiymat olinişini tanlaş mumkin.
 + **Harakat seziladigan joy (birinçi röyxat)**
   + `Özi` : harakatni şu obyekt ustida sezadi.  
-  + `Video ekran` : harakatni kamera olayotgan butun ekranda sezadi.
+  + `Ekran` : harakatni kamera olayotgan butun ekranda sezadi.
 + **Olinadigan qiymat (ikkinçi röyxat)**
   + `harakat` : harakat kiçik va sekin bölsa 0 ga yaqin, katta va köp bölsa katta son qaytadi.
   + `x yönaliş` : öngga harakat qilganda musbat tomonga, çapga harakat qilganda manfiy tomonga ortib boradigan son qaytadi.
@@ -143,7 +143,7 @@ Qölni taniş boşlanmagan bölsa, har doim yolğon qiymat beradi.
 
 
 
-## 11. Tanilgan qölning soni
+## 11. Tanilgan qöllar soni
 
 ![block-ai-hand](images/block-ai-hand-05.png)
 
@@ -152,7 +152,7 @@ Neçta qöl tanilganini qaytaradigan qiymat bloki.
 Köpi bilan 2 ta qölni taniş mumkin.
 
 
-## 12. `[1]`-qölning `[boş barmoği]` ni `[uçi]` ga joylaştiriş
+## 12. `[1]`-qölning `[boş barmoği]` `[uçi]` ga joylaştiriş
 
 ![block-ai-hand](images/block-ai-hand-06.png)
 
@@ -162,7 +162,7 @@ Oçiladigan röyxatlarni (<img src="images/icon/dropdown-ai.png" style="zoom:50%
 
 
 
-## 13. `(2)` soniya davomida `[1]`-qölning `[boş barmoği]` ni `[uçi]` ga joylaştiriş
+## 13. `(2)` soniya davomida `[1]`-qölning `[boş barmoği]` `[uçi]` ga joylaştiriş
 
 ![block-ai-hand](images/block-ai-hand-07.png)
 
@@ -172,7 +172,7 @@ Oçiladigan röyxatlarni (<img src="images/icon/dropdown-ai.png" style="zoom:50%
 
 
 
-## 14. `[1]`-qölning `[boş barmoği]` ni `[uçi]` ni `[x]` qiymati
+## 14. `[1]`-qölning `[boş barmoği]` `[uçi]` ning `[x]` qiymati
 
 ![block-ai-hand](images/block-ai-hand-08.png)
 

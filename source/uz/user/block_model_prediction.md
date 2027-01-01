@@ -98,7 +98,7 @@ Natija yoqsa, öng yuqoridagi tugmalar orqali modeldan foydalaniş yoki uni saql
 
 Örgatgandan keyin ma’lumotlar yoki örgatiş şartlari özgartirilsa, ikkala tugma yana faolsiz böladi. Özgartirilgan holatda yana bir marta örgating.
 
-## 1. Modelini qayta örgatiş
+## 1. Modelni qayta örgatiş
 
 ![block-ai-model-prdc-01](images/block-ai-model-prdc-01.png)
 
@@ -144,7 +144,7 @@ Oçiladigan röyxatni (<img src="images/icon/dropdown-ai.png" style="zoom:50%;" 
 
 Tanlangan örgatiş şartini kiritilgan qiymatga özgartiradi.
 
-Yangi örgatiş şarti «Modelini qayta örgatiş» bloki bilan model qayta örgatilgandan keyin amal qiladi.
+Yangi örgatiş şarti «Modelni qayta örgatiş» bloki bilan model qayta örgatilgandan keyin amal qiladi.
 
 Epoxa 1 dan kiçik yoki butun bölmagan son bölsa, örganiş tezligi 0 dan katta bölmasa yoki tekşiriş nisbati 0,1–0,9 oraliğidan çiqsa, şart notöğri hisoblanadi va loyiha işga tuşganda xatolik yuz beradi.
 

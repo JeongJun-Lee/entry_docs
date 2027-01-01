@@ -17,7 +17,7 @@ Sun’iy intellekt 80 ga yaqin turli obyektni qanday tanişini oson sinab köri�
 + Kamera ulangan bölsa-yu, blok işlamasa yoki video körinmasa, kompyuterning maxfiylik sozlamalarida kameradan foydalanişga ruxsat berilganini hamda kamera boşqa dasturda band emasligini tekşiring.
 
 Obyektni taniş bloklari taniydigan obyektlar quyidagiça.
-+ `odam`, `velosiped`, `avtomobil`, `mototsikl`, `samalyot`, `avtobus`, `poezd`, `yuk maşinasi`, `kema`, `svetofor`, `yonğin krani`, `töxtaş belgisi`, `avtoturargoh taymer`, `skameyka`, `quş`, `muşuk`, `kuçuk`, `ot`, `qöy`, `mol`, `fil`, `ayiq`, `zebra`, `jirafa`, `ryukzak`, `soyabon`, `sumka`, `galstuk`, `çamadon`, `frizbi`, `çanği`, `snoubord`, `sport koptok`, `varrak`, `beysbaol tayoqçasi`, `beysbol qölqop`, `skeytbord`, `surfbord`, `tennis raketkasi`, `şişa`, `vino stakan`, `stakan`, `vilka`, `piçoq`, `qoşiq`, `kosa`, `banan`, `olma`, `sandviç`, `mandarin`, `broccoli`, `sabzi`, `hot dog`, `pizza`, `ponçik`, `tort`, `stul`, `divan`, `sopol ösimlik`, `yotoq`, `ovqatlaniş stoli`, `hojatxona`, `tv`, `laptop`, `siçiqon`, `teleboşqariş`, `klaviatura`, `telefon`, `mikrotölqini`, `tandir`, `toster`, `rakovina`, `sovutgiç`, `kitob`, `soat`, `guldon`, `qayçi`, `teddy ayiqça`, `soç quritgiç`, `tiş çötkasi`
++ `odam`, `velosiped`, `avtomobil`, `mototsikl`, `samolyot`, `avtobus`, `poezd`, `yuk maşinasi`, `kema`, `svetofor`, `yonğin krani`, `töxtaş belgisi`, `avtoturargoh taymer`, `skameyka`, `quş`, `muşuk`, `it`, `ot`, `qöy`, `mol`, `fil`, `ayiq`, `zebra`, `jirafa`, `ryukzak`, `soyabon`, `sumka`, `galstuk`, `çamadon`, `frizbi`, `çanği`, `snoubord`, `sport koptok`, `varrak`, `beysbol tayoqçasi`, `beysbol qölqopi`, `skeytbord`, `surfbord`, `tennis raketkasi`, `şişa`, `qadah`, `stakan`, `vilka`, `piçoq`, `qoşiq`, `kosa`, `banan`, `olma`, `sandviç`, `apelsin`, `broccoli`, `sabzi`, `hot dog`, `pizza`, `ponçik`, `tort`, `stul`, `divan`, `sopol ösimlik`, `yotoq`, `ovqatlaniş stoli`, `hojatxona`, `tv`, `laptop`, `siçqonça`, `masofaviy pult`, `klaviatura`, `telefon`, `mikrotölqinli peç`, `duxovka`, `toster`, `rakovina`, `sovutgiç`, `kitob`, `soat`, `guldon`, `qayçi`, `teddy ayiqça`, `soç quritgiç`, `tiş çötkasi`
 
 
 
@@ -48,7 +48,7 @@ Qurilmaga kamera ulangan bölsa rost, aks holda yolğon qiymat beradigan blok.
 
 
 
-## 4. Video ekranni `[gorizontal]` ga ögiriş
+## 4. Video ekranni `[gorizontal]` böyiça ögiriş
 
 ![block-ai-video](images/block-ai-video-04.png)
 
@@ -60,7 +60,7 @@ Oçiladigan röyxatni (<img src="images/icon/dropdown-ai.png" style="zoom:50%;" 
 
 
 
-## 5. Videoning tiniqligini `(0)` ga sozlaş
+## 5. Video şaffofligini `(0)` ga sozlaş
 
 ![block-ai-video](images/block-ai-video-05.png)
 
@@ -70,7 +70,7 @@ Bu blok işlatilmasa, şaffoflik darajasi odatda 50% böladi.
 
 
 
-## 6. `[Özi]` da tanigan `[harakat]` ning qiymati
+## 6. `[Özi]` da tanilgan `[harakat]` ning qiymati
 
 ![block-ai-video](images/block-ai-video-06.png)
 
@@ -79,7 +79,7 @@ Video ekranda obyekt yoki bajariliş ekrani sezgan harakat darajasini qaytaradig
 Oçiladigan röyxatlarni (<img src="images/icon/dropdown-ai.png" style="zoom:50%;" />) bosib, harakat qayerda sezilişini va qaysi qiymat olinişini tanlaş mumkin.
 + **Harakat seziladigan joy (birinçi röyxat)**
   + `Özi` : harakatni şu obyekt ustida sezadi.  
-  + `Video ekran` : harakatni kamera olayotgan butun ekranda sezadi.
+  + `Ekran` : harakatni kamera olayotgan butun ekranda sezadi.
 + **Olinadigan qiymat (ikkinçi röyxat)**
   + `harakat` : harakat kiçik va sekin bölsa 0 ga yaqin, katta va köp bölsa katta son qaytadi.
   + `x yönaliş` : öngga harakat qilganda musbat tomonga, çapga harakat qilganda manfiy tomonga ortib boradigan son qaytadi.
@@ -133,7 +133,7 @@ Obyektni taniş boşlanmagan bölsa, har doim yolğon qiymat beradi.
 
 
 
-## 11. Tanilgan obyektning soni
+## 11. Tanilgan obyektlar soni
 
 ![block-ai-object](images/block-ai-object-05.png)
 

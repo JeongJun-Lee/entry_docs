@@ -7,11 +7,11 @@ category: "팝업"
 order: 45
 ---
 
-## «SI modelini öqitiş» oynasi
+## «SI modelini örgatiş» oynasi
 
-<img src="images/offline-model/menu-train-model.png" alt="SI bloklari bölimidagi SI modelini öqitiş tugmasi" width="560" />
+<img src="images/offline-model/menu-train-model.png" alt="SI bloklari bölimidagi SI modelini örgatiş tugmasi" width="560" />
 
-SI bloklari bölimida «SI modelini öqitiş» tugmasini bossangiz, «SI örganiş modelini tanlang» oynasi oçiladi.
+SI bloklari bölimida «SI modelini örgatiş» tugmasini bossangiz, «Örgatiladigan SI modelini tanlang» oynasi oçiladi.
 Yangi model örgatsangiz yoki avval örgatilgan modelni qöllasangiz, şu modelning bloklari bloklar bölimida paydo böladi.
 
 + Oflayn Entry’da modelni **internetsiz va tizimga kirmasdan** örgatiş mumkin. Örgatiş özingizning kompyuteringizda bajariladi, kiritilgan ma’lumotlar va örgatilgan model serverga yuborilmaydi.

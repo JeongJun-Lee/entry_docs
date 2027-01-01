@@ -76,7 +76,7 @@ Natija yoqsa, öng yuqoridagi tugmalar orqali modeldan foydalaniş yoki uni saql
 
 Örgatgandan keyin ma’lumotlar yoki örgatiş şartlari özgartirilsa, ikkala tugma yana faolsiz böladi. Özgartirilgan holatda yana bir marta örgating.
 
-## 1. Modelini qayta örgatiş
+## 1. Modelni qayta örgatiş
 
 ![block-ai-model-clst-01](images/block-ai-model-clst-01.png)
 
@@ -122,7 +122,7 @@ Oçiladigan röyxatni (<img src="images/icon/dropdown-ai.png" style="zoom:50%;" 
 
 Klasterlar sonini kiritilgan qiymatga özgartiradi. 
 
-Yangi klasterlar soni «Modelini qayta örgatiş» bloki bilan model qayta örgatilgandan keyin amal qiladi.
+Yangi klasterlar soni «Modelni qayta örgatiş» bloki bilan model qayta örgatilgandan keyin amal qiladi.
 
 
 ## 6. Markaz nuqtasi mezonini `[K-örtaça++ algoritmi]` ga özgartiriş
@@ -131,7 +131,7 @@ Yangi klasterlar soni «Modelini qayta örgatiş» bloki bilan model qayta örga
 
 Klasterlarning boşlanğiç markaz nuqtasi mezonini tanlangan mezonga özgartiradi. 
 
-Yangi mezon «Modelini qayta örgatiş» bloki bilan model qayta örgatilgandan keyin amal qiladi.
+Yangi mezon «Modelni qayta örgatiş» bloki bilan model qayta örgatilgandan keyin amal qiladi.
 
 Oçiladigan röyxatni (<img src="images/icon/dropdown-ai.png" style="zoom:50%;" />) bosib, «K-örtaça++ algoritmi» yoki «Tasodifiy»ni tanlaş mumkin.
 

@@ -21,7 +21,7 @@ Entry’degi klasterlew algoritmi — **k-orta (k-Means)**. Tómendegi súwrette
 
 #### Úyretiwden aldın: keste qosıw
 
-Sanlı model joybarǵa qosılǵan **keste** tiykarında úyretiledi. Aldın «Maǵlıwmat analizi» blokları bóliminde [Keste shaqırıw] túymesin, soń [Keste qosıw] túymesin basıp, úyretiw ushın kerekli kesteni qosıń.
+Sanlı model joybarǵa qosılǵan **keste** tiykarında úyretiledi. Aldın «Data analizi» blokları bóliminde [Keste shaqırıw] túymesin, soń [Keste qosıw] túymesin basıp, úyretiw ushın kerekli kesteni qosıń.
 
 ![Maǵlıwmatlardı analizlew bóliminde aldın keste shaqırıw, soń keste qosıw túymesi basılıwı súwreti](images/offline-model/concept-data-menu.png)
 

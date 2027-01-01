@@ -76,7 +76,7 @@ Natija yoqsa, öng yuqoridagi tugmalar orqali modeldan foydalaniş yoki uni saql
 
 # II. Umumiy bloklar
 
-## 1. Modelini qayta örgatiş
+## 1. Modelni qayta örgatiş
 
 ![block-model-clas](images/block-model-clas-01.png)
 
@@ -116,7 +116,7 @@ Qiymat model toifasining nomi (matn) körinişida böladi.
 «asosiy xususiyat 1», «asosiy xususiyat 2» örnida modelni örgatişda tanlangan xususiyat nomlari körinadi. Asosiy xususiyatlar soniga qarab, qiymat kiritiladigan joylar soni ham köpayadi.
 
 
-## 5. asosiy xususiyat 1 `(10)` asosiy xususiyat 2 `(10)` ning tasnif natijasi `[sinf 1]` mi?
+## 5. asosiy xususiyat 1 `(10)` asosiy xususiyat 2 `(10)` ning tasnif natijasi `[toifa 1]` mi?
 
 ![block-model-clas](images/block-model-clas-05.png)
 
@@ -164,10 +164,10 @@ Oçiladigan röyxatni (<img src="images/icon/dropdown-ai.png" style="zoom:50%;" 
 
 Qöşnilar sonini kiritilgan qiymatga özgartiradi. 
 
-Yangi qöşnilar soni «Modelini qayta örgatiş» bloki bilan model qayta örgatilgandan keyin amal qiladi.
+Yangi qöşnilar soni «Modelni qayta örgatiş» bloki bilan model qayta örgatilgandan keyin amal qiladi.
 
 
-## 3. asosiy xususiyat 1 `(10)` asosiy xususiyat 2 `(10)` ning `[sinf 1]` uçun `[Qöşnilar soni]`
+## 3. asosiy xususiyat 1 `(10)` asosiy xususiyat 2 `(10)` ning `[toifa 1]` uçun `[Qöşnilar soni]`
 
 ![block-model-clas-knn](images/block-model-clas-knn-03.png)
 
@@ -244,7 +244,7 @@ Epoxalar soni va örganiş tezligini birgalikda sozlagan yaxşi. Odatiy qiymatla
 
 Modelning örgatiş şartini özgartiradi.  
 
-Yangi örgatiş şarti «Modelini qayta örgatiş» bloki bilan model qayta örgatilgandan keyin amal qiladi.
+Yangi örgatiş şarti «Modelni qayta örgatiş» bloki bilan model qayta örgatilgandan keyin amal qiladi.
 
 + **Örgatiş şarti**
   
@@ -257,10 +257,10 @@ Yangi örgatiş şarti «Modelini qayta örgatiş» bloki bilan model qayta örg
 
 Modelning optimallaştiriş algoritmini özgartiradi.  
 
-Yangi algoritm «Modelini qayta örgatiş» bloki bilan model qayta örgatilgandan keyin amal qiladi.
+Yangi algoritm «Modelni qayta örgatiş» bloki bilan model qayta örgatilgandan keyin amal qiladi.
 
 
-## 3. asosiy xususiyat 1 `(10)` asosiy xususiyat 2 `(10)` ning `[sinf 1]` ga bölgan ehtimoli
+## 3. asosiy xususiyat 1 `(10)` asosiy xususiyat 2 `(10)` ning `[toifa 1]` ga bölgan ehtimoli
 
 ![block-model-clas-lr](images/block-model-clas-lr-03.png)
 
@@ -310,7 +310,7 @@ Toifalar orasidan eng keng «yöl» oçiladi va şu yölning örtasi böyiça ta
 
 Modelning örgatiş şartini özgartiradi.  
 
-Yangi örgatiş şarti «Modelini qayta örgatiş» bloki bilan model qayta örgatilgandan keyin amal qiladi.
+Yangi örgatiş şarti «Modelni qayta örgatiş» bloki bilan model qayta örgatilgandan keyin amal qiladi.
 
 + **Örgatiş şarti**
   
@@ -323,7 +323,7 @@ Yangi örgatiş şarti «Modelini qayta örgatiş» bloki bilan model qayta örg
 
 Örgatiş şartlaridan yadroni çiziqliga özgartiradi.  
 
-Yangi örgatiş şarti «Modelini qayta örgatiş» bloki bilan model qayta örgatilgandan keyin amal qiladi.
+Yangi örgatiş şarti «Modelni qayta örgatiş» bloki bilan model qayta örgatilgandan keyin amal qiladi.
 
 
 ## 3. Yadroni `[Polinom]` ga özgartiriş va `[Daraja]` ni `(3)` ga belgilaş
@@ -334,7 +334,7 @@ Yangi örgatiş şarti «Modelini qayta örgatiş» bloki bilan model qayta örg
 
 Polinom tanlansa, darajani, RBF tanlansa, gamma qiymatini belgilaş mumkin.  
 
-Yangi örgatiş şarti «Modelini qayta örgatiş» bloki bilan model qayta örgatilgandan keyin amal qiladi.
+Yangi örgatiş şarti «Modelni qayta örgatiş» bloki bilan model qayta örgatilgandan keyin amal qiladi.
 
 
 ## 4. Modelning `[Umumiy aniqlik]` körsatkiçi
@@ -381,7 +381,7 @@ Jadvaldagi sonli ma’lumotlarni qaror daraxti algoritmi yordamida toifalarga ta
 
 Modelning örgatiş şartini özgartiradi.  
 
-Yangi örgatiş şarti «Modelini qayta örgatiş» bloki bilan model qayta örgatilgandan keyin amal qiladi. Ikkala şart uçun ham 2 yoki undan katta qiymat kiriting.
+Yangi örgatiş şarti «Modelni qayta örgatiş» bloki bilan model qayta örgatilgandan keyin amal qiladi. Ikkala şart uçun ham 2 yoki undan katta qiymat kiriting.
 
 + **Örgatiş şarti**
   

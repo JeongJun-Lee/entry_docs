@@ -53,7 +53,7 @@ Oçiladigan röyxatlarni (<img src="images/icon/dropdown-table.png" style="zoom:
 
 
 
-## 5. Jadval `[jadval]` ni özgartirmasdan saqlaş
+## 5. Jadval `[jadval]` ni joriy holatida saqlaş
 
 ![block-table](images/block-table-05.png)
 

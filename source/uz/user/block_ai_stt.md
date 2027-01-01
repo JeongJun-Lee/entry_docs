@@ -71,7 +71,7 @@ Oçiladigan röyxatni (<img src="images/icon/dropdown-ai.png" style="zoom:50%;" 
 
 
 
-## 5. Tanigan nutq ovozini `[körsatiş]`
+## 5. Tanilgan nutq ovozini `[körsatiş]`
 
 ![block-ai-tts](images/block-ai-tts-05.png)
 

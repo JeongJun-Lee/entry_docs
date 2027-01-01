@@ -12,7 +12,7 @@ order: 44
 <img src="images/popup/button-load-table.png" alt="button-load-table" style="zoom:40%;" />
 
 
-«Maǵlıwmat analizi» blokları bóliminde «Keste shaqırıw» túymesin bassańız, usı ayna ashıladı.  
+«Data analizi» blokları bóliminde «Keste shaqırıw» túymesin bassańız, usı ayna ashıladı.  
 Joybarda paydalanbaqshı bolǵan kestelerdi qosıp, joqarı oń múyeshtegi «Qollanıw» túymesin bassańız, maǵlıwmatlardı analizlew blokları bloklar bóliminde payda boladı.
 
 

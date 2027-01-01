@@ -22,7 +22,7 @@ Model örgatilgandan keyin unga örgatişda işlatilmagan yangi ma’lumot kirit
 
 Barça modellarni örgatiş jarayoni bir-biriga öxşaydi.
 
-1. Sun’iy intellekt bloklari bölimida [SI modelini öqitiş] tugmasini bosib, modelni tanlang.
+1. Sun’iy intellekt bloklari bölimida [SI modelini örgatiş] tugmasini bosib, modelni tanlang.
 2. Model örganadigan ma’lumotlarni kiriting.
 3. Örgatiş tugmasini bosing va jarayon tugaşini kuting.
 4. Yangi ma’lumot kiritib, natijani tekşiring.
@@ -34,7 +34,7 @@ Oynadan foydalaniş haqida batafsil «[Sun’iy intellekt modelini örgatiş](po
 
 + Modelni internetga ulanmasdan va hisobga kirmasdan örgatiş mumkin.
 + Model sizning kompyuteringizda örgatiladi. Kompyuter quvvati va ma’lumotlar hajmiga qarab köp vaqt ketişi mumkin.
-+ Örgatiş ma’lumotlari serverga yuborilmaydi. Lekin loyiha fayliga model, öqitiş namunalari qöşilgan model fayliga esa siz kiritgan surat va ovozlar ham saqlanadi. Faylni boşqalarga berişdan oldin unda mualliflik huquqi buziladigan yoki şaxsiy ma’lumotlar yöqligini tekşiring.
++ Örgatiş ma’lumotlari serverga yuborilmaydi. Lekin loyiha fayliga model, örgatiş namunalari qöşilgan model fayliga esa siz kiritgan surat va ovozlar ham saqlanadi. Faylni boşqalarga berişdan oldin unda mualliflik huquqi buziladigan yoki şaxsiy ma’lumotlar yöqligini tekşiring.
 + Örgatiladigan modellar soni çeklanmagan. Modellar «Mening modellarim» bölimida saqlanadi, har bir kompyuterda alohida turadi.
 + Model qöllangan loyihani saqlasangiz, model ham loyiha fayliga qöşib saqlanadi. Bu faylni boşqa kompyuterdagi oflayn Entry’da oçganda ham modeldan foydalaniş mumkin.
 + Onlayn Entry’da örgatilgan model faylini (entm) oflayn Entry’da işlatib bölmaydi. Ma’lumotlarni oflayn Entry’ga kiritib, modelni qaytadan örgating.
