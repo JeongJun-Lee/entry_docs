@@ -30,7 +30,6 @@ order: 6
 + 함수![icon-block-element-function](images/icon/icon-block-element-function.png)
 + 데이터분석![icon-block-element-data](images/icon/icon-block-element-data.png)
 + 인공지능![icon-block-element-ai](images/icon/icon-block-element-ai.png)
-+ 확장![icon-block-element-extension](images/icon/icon-block-element-extension.png)
 + 하드웨어![icon-block-element-hardware](images/icon/icon-block-element-hardware.png)
 
 
