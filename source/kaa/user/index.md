@@ -30,7 +30,7 @@ Entry’diń barlıq blokları hám funkciyaları tolıq túsindirilgen hújjetl
 
 #### 　
 Negizinde, Entry’den paydalanıw ushın bul hújjetlerdiń hámmesin oqıp shıǵıw shárt emes.
-Házir-aq «[Joybar jaratıw](https://playentry.org/ws)» menyusin basıń hám ózińizge unaǵan reńdegi bloklardı jıynap kóriń.
+Házir-aq offlayn Entry dástúrin ashıń hám ózińizge unaǵan reńdegi bloklardı jıynap kóriń.
 (_Kishkene másláhát: jasıl reńli «Baslaw» blogınan baslań!_)
 Bir-eki bloktı jalǵap, [Joybardı iske túsiriw ►] túymesin bassańız,
 ózińiz jaratqan birinshi dástúr (ele azmaz olaq bolsa da) isley baslaydı.

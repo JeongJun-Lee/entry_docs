@@ -30,7 +30,7 @@ Entry’ning barça bloklari va funksiyalari batafsil tuşuntirilgan hujjatlar t
 
 #### 　
 Aslida Entry’dan foydalaniş uçun bu hujjatlarning hammasini öqib çiqiş şart emas.
-Hoziroq «[Loyiha yaratiş](https://playentry.org/ws)» menyusini bosing va özingizga yoqqan rangdagi bloklarni yiğib köring.
+Hoziroq oflayn Entry dasturini oçing va özingizga yoqqan rangdagi bloklarni yiğib köring.
 (_Kiçik maslahat: yaşil rangli «Boşlaş» blokidan boşlang!_)
 Bir-ikkita blokni ulab, [Loyihani işga tuşiriş ►] tugmasini bossangiz,
 özingiz yaratgan birinçi dastur (hali biroz qöpolroq bölsa ham) işlay boşlaydi.
