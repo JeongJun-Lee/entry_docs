@@ -1,11 +1,12 @@
+<% var links = languageLinks(page.path); %>
+<% var currentLink = links.find(function (link) { return link.current }); %>
+<% if (links.length > 1) { %>
 <li class="nav-dropdown-container language">
-  <a class="nav-link">Translations</a><span class="arrow"></span>
+  <button type="button" class="nav-link language-button" aria-label="<%= __('menu.language') %>: <%= currentLink.label %>"><%= currentLink.label %><span class="arrow"></span></button>
   <ul class="nav-dropdown">
-    <li><a href="https://cn.vuejs.org/" class="nav-link" target="_blank">中文</a></li>
-    <li><a href="https://jp.vuejs.org/" class="nav-link" target="_blank">日本語</a></li>
-    <li><a href="https://ru.vuejs.org/" class="nav-link" target="_blank">Русский</a></li>
-    <li><a href="https://kr.vuejs.org/" class="nav-link" target="_blank">한국어</a></li>
-    <li><a href="https://br.vuejs.org/" class="nav-link" target="_blank">Português</a></li>
-    <li><a href="https://fr.vuejs.org/" class="nav-link" target="_blank">Français</a></li>
+    <% links.forEach(function (link) { %>
+    <li><a href="<%- link.url %>" class="nav-link<%- link.current ? ' current' : '' %>" lang="<%- link.code %>" hreflang="<%- link.code %>"<%- link.current ? ' aria-current="true"' : '' %>><%= link.label %></a></li>
+    <% }) %>
   </ul>
 </li>
+<% } %>

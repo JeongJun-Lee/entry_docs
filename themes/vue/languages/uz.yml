@@ -1,0 +1,44 @@
+# 2026년 개정 라틴 표기(Ö, Ğ, Ş, Ç)를 쓴다
+site_description: "Entry Docs — Entry foydalanuvçilari uçun viki"
+menu:
+  entryjs: Dasturlaş
+  guide: Qurilmalar
+  user: Viki
+  language: Tilni tanlaş
+search:
+  placeholder: Qidiruv
+  recent: Sönggi qidiruvlar
+  remove_recent: "«{term}» qidiruvini öçiriş"
+  suggestions: Tavsiya etilgan qidiruvlar
+  shortcuts: Tezkor havolalar
+untranslated: Koreys tilidagi sahifa
+# 키는 문서의 category 값(한국어)이다
+category:
+  작품: Loyihalar
+  화면의 구성 요소: Ekran elementlari
+  블록: Bloklar
+  팝업: Qalqib çiquvçi oynalar
+# Pagefind 에 없는 언어라 검색창 문구를 직접 넘긴다. 키는 Pagefind 의 번역 키다.
+pagefind:
+  placeholder: Qidiruv
+  clear_search: Tozalaş
+  load_more: Yana natijalarni körsatiş
+  search_label: Saytdan qidiriş
+  zero_results: "[SEARCH_TERM] böyiça natija topilmadi"
+  many_results: "[SEARCH_TERM] böyiça [COUNT] ta natija"
+  one_result: "[SEARCH_TERM] böyiça [COUNT] ta natija"
+  total_zero_results: Natija yöq
+  total_one_result: "[COUNT] ta natija"
+  total_many_results: "[COUNT] ta natija"
+  alt_search: "[SEARCH_TERM] böyiça natija topilmadi. Uning örniga [DIFFERENT_TERM] böyiça natijalar körsatilmoqda"
+  search_suggestion: "[SEARCH_TERM] böyiça natija topilmadi. Quyidagilardan birini qidirib köring:"
+  searching: "[SEARCH_TERM] qidirilmoqda..."
+  results_label: Qidiruv natijalari
+  keyboard_navigate: ötiş
+  keyboard_select: tanlaş
+  keyboard_clear: tozalaş
+  keyboard_close: yopiş
+  keyboard_search: qidiriş
+  error_search: Qidiruvda xatolik yuz berdi
+  input_hint: Yozişingiz bilan natijalar körinadi
+  loading: Yuklanmoqda

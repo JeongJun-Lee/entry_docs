@@ -1,0 +1,100 @@
+'use strict';
+
+/*
+ * 사용자 위키(/user/) 다국어 지원 헬퍼.
+ * 번역 문서는 source/<언어 코드>/user/ 에 한국어 원문과 같은 파일 이름으로 둔다.
+ * 언어 목록은 themes/vue/_config.yml 의 languages, 화면 문구는 themes/vue/languages/<언어 코드>.yml 에 있다.
+ */
+const fs = require('fs');
+const path = require('path');
+
+const SECTION = 'user/';
+
+const languages = () => hexo.theme.config.languages || [];
+const defaultLang = () => languages()[0].code;
+const findPage = (pagePath) => hexo.locals.get('pages').findOne({ path: pagePath });
+
+function langOf(pagePath) {
+  const first = pagePath.split('/')[0];
+  return languages().some(({ code }) => code === first && code !== defaultLang()) ? first : defaultLang();
+}
+
+// 언어 코드를 뗀 경로 = 한국어 원문의 경로
+function basePath(pagePath) {
+  const lang = langOf(pagePath);
+  return lang === defaultLang() ? pagePath : pagePath.slice(lang.length + 1);
+}
+
+function translation(pagePath, lang) {
+  const base = basePath(pagePath);
+  return findPage(lang === defaultLang() ? base : `${lang}/${base}`);
+}
+
+hexo.extend.helper.register('pageLang', langOf);
+hexo.extend.helper.register('defaultLang', defaultLang);
+hexo.extend.helper.register('translation', translation);
+
+// 해당 언어의 위키 첫 페이지. 아직 번역되지 않았으면 한국어 첫 페이지로 보낸다.
+hexo.extend.helper.register('wikiHome', function (lang) {
+  const home = translation(`${SECTION}index.html`, lang) ? lang : defaultLang();
+  return this.url_for(`${home === defaultLang() ? '' : `/${home}`}/${SECTION}`);
+});
+
+// 언어 메뉴 항목. 위키 밖이면 빈 배열. 이 문서의 번역이 없는 언어는 그 언어의 첫 페이지로 연결한다.
+hexo.extend.helper.register('languageLinks', function (pagePath) {
+  if (!basePath(pagePath).startsWith(SECTION)) return [];
+  return languages().map(({ code, label }) => {
+    const page = translation(pagePath, code);
+    const target = page || translation(`${SECTION}index.html`, code);
+    return target && {
+      code,
+      label,
+      url: this.url_for(target.path.replace(/index\.html$/, '')),
+      translated: !!page,
+      current: code === langOf(pagePath),
+    };
+  }).filter(Boolean);
+});
+
+// 카테고리 이름은 문서에서 한국어 그대로 쓰고(정렬 기준), 보여 줄 때만 번역한다
+hexo.extend.helper.register('categoryLabel', function (category) {
+  // 기본 언어 파일에는 category 가 없어, 그대로 찾으면 다른 언어의 번역이 나온다
+  if (langOf(this.page.path) === defaultLang()) return category;
+  const key = `category.${category}`;
+  const label = this.__(key);
+  return label === key ? category : label;
+});
+
+// Pagefind 가 지원하지 않는 언어의 검색창 문구(언어 파일의 pagefind). 없으면 null.
+hexo.extend.helper.register('pagefindStrings', function () {
+  const prefix = 'pagefind.';
+  const strings = Object.entries(hexo.theme.i18n.get([langOf(this.page.path)]))
+    .filter(([key]) => key.startsWith(prefix))
+    .map(([key, value]) => [key.slice(prefix.length), value]);
+  return strings.length ? Object.fromEntries(strings) : null;
+});
+
+/*
+ * 번역 문서의 본문에서
+ * - images/ 는 같은 언어 폴더에 그 이미지가 있으면 그것을, 없으면 한국어 원문의 이미지를 가리키게 하고
+ * - 위키 문서 링크는 번역이 있으면 번역 문서로, 없으면 한국어 원문으로 연결한다.
+ */
+hexo.extend.helper.register('localizedContent', function (page) {
+  const lang = langOf(page.path);
+  if (lang === defaultLang()) return page.content;
+
+  const siteUrl = hexo.config.url.replace(/\/$/, '');
+  return page.content
+    .replace(/(<img[^>]*?\ssrc=")(images\/[^"]+)"/g, (match, before, src) => {
+      const local = `${lang}/${SECTION}${src}`;
+      const exists = fs.existsSync(path.join(hexo.source_dir, decodeURI(local)));
+      return `${before}${this.url_for(`/${exists ? local : SECTION + src}`)}"`;
+    })
+    .replace(/(<a[^>]*?\shref=")([^"#]+)(#[^"]*)?"/g, (match, before, href, hash = '') => {
+      const local = href.startsWith(siteUrl) ? href.slice(siteUrl.length) : href;
+      const found = local.match(/^(?:\/user\/)?([\w-]+\.html)$/) || (local === '/user/' && [local, 'index.html']);
+      if (!found) return match;
+      const target = translation(SECTION + found[1], lang) || { path: SECTION + found[1] };
+      return `${before}${this.url_for(target.path)}${hash}"`;
+    });
+});

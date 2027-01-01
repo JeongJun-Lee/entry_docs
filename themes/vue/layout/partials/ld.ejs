@@ -15,7 +15,7 @@
         "dateCreated": "<%- date(page.date, 'YYYY-MM-DD') %>",
         <% if (page.updated) { %>"dateModified": "<%- date(page.updated, 'YYYY-MM-DD') %>",<% } %>
         "url": "<%- url_for(config.url + '/' + page.path) %>",
-        "description": "<%- page.description ? page.description : theme.site_description %>",
+        "description": "<%- page.description ? page.description : __('site_description') %>",
         <% if (page.content) { %>"wordCount": "<%- page.content.split(' ').length %>",<% } %>
         "publisher": <% if (page.author) { %>"<%= page.author %>"<% } else { %>"<%= config.author %>"<% } %>,
         "mainEntityOfPage": {

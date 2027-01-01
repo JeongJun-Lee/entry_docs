@@ -3,8 +3,19 @@
  * 마크업은 layout/partials/search_modal.ejs, 목록 설정은 themes/vue/_config.yml 의 search 에 있다.
  * pagefind-component-ui.js 다음에 module 로 불러야 window.PagefindComponents 를 쓸 수 있다.
  */
-const STORAGE_KEY = 'entry-docs:recent-searches';
+// 검색 색인이 언어별로 나뉘므로 최근 검색어도 언어별로 남긴다(한국어는 기존 키를 그대로 쓴다)
+const PAGE_LANG = document.documentElement.lang;
+const STORAGE_KEY = `entry-docs:recent-searches${PAGE_LANG === 'ko' ? '' : `:${PAGE_LANG}`}`;
 const MAX_RECENT = 5;
+
+// Pagefind 에 없는 언어(우즈벡어·카라칼팍어)는 문구를 먼저 넘기고 모달을 꺼낸다.
+// 모달이 그려진 뒤에 setTranslations 를 부르면 dialog 가 이중으로 감싸여 열리지 않는다.
+const modalTemplate = document.querySelector('template[data-pagefind-strings]');
+if (modalTemplate) {
+    window.PagefindComponents.getInstanceManager().getInstance('default')
+        .setTranslations(JSON.parse(modalTemplate.dataset.pagefindStrings));
+    modalTemplate.replaceWith(modalTemplate.content);
+}
 
 const modal = document.querySelector('pagefind-modal');
 const panel = document.querySelector('[data-search-panel]');
@@ -62,7 +73,7 @@ function renderRecent() {
         removeButton.type = 'button';
         removeButton.className = 'search-recent-remove';
         removeButton.dataset.searchRemove = term;
-        removeButton.setAttribute('aria-label', `최근 검색어 '${term}' 지우기`);
+        removeButton.setAttribute('aria-label', panel.dataset.removeLabel.replace('{term}', () => term));
         removeButton.innerHTML = '<svg viewBox="0 0 16 16" width="10" height="10" aria-hidden="true"><path d="M3 3l10 10M13 3L3 13" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>';
 
         item.append(termButton, removeButton);

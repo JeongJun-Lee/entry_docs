@@ -1,0 +1,13 @@
+site_description: "Entry Docs - 엔트리 개발 가이드&위키"
+menu:
+  entryjs: 개발 가이드
+  guide: 하드웨어 가이드
+  user: 사용자 위키
+  language: 언어 선택
+search:
+  placeholder: 검색
+  recent: 최근 검색어
+  remove_recent: "최근 검색어 '{term}' 지우기"
+  suggestions: 추천 검색어
+  shortcuts: 가이드 바로가기
+untranslated: 한국어 문서

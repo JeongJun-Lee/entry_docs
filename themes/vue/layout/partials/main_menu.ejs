@@ -1,15 +1,20 @@
+<%
+  // 개발·하드웨어 가이드는 한국어만 있으므로 번역된 위키에서는 KO 표시를 붙인다
+  var koBadge = pageLang(page.path) === defaultLang() ? '' : '<span class="ko-badge" title="' + __('untranslated') + '">KO</span>';
+%>
 <li class="search-query-<%- context %>-wrapper">
-  <pagefind-modal-trigger id="search-query-<%- context %>" placeholder="검색"<%- context === 'nav' ? '' : ' hide-shortcut' %>></pagefind-modal-trigger>
+  <pagefind-modal-trigger id="search-query-<%- context %>" placeholder="<%= __('search.placeholder') %>"<%- context === 'nav' ? '' : ' hide-shortcut' %>></pagefind-modal-trigger>
 </li>
 <li>
-  <a href="<%- url_for("/entryjs/") %>" class="nav-link<%- page.path.indexOf('entryjs') === 0 ? ' current' : '' %>" itemprop="url">개발 가이드</a>
+  <a href="<%- url_for("/entryjs/") %>" class="nav-link<%- page.path.indexOf('entryjs') === 0 ? ' current' : '' %>" itemprop="url"><%= __('menu.entryjs') %><%- koBadge %></a>
 </li>
 <li>
-  <a href="<%- url_for("/guide/") %>" class="nav-link<%- page.path.match(/guide/) ? ' current' : '' %>" itemprop="url">하드웨어 가이드</a>
+  <a href="<%- url_for("/guide/") %>" class="nav-link<%- page.path.match(/guide/) ? ' current' : '' %>" itemprop="url"><%= __('menu.guide') %><%- koBadge %></a>
 </li>
 <li>
-    <a href="<%- url_for("/user/") %>" class="nav-link<%- page.path.match(/user/) ? ' current' : '' %>" itemprop="url">사용자 위키</a>
+    <a href="<%- wikiHome(pageLang(page.path)) %>" class="nav-link<%- page.path.match(/user/) ? ' current' : '' %>" itemprop="url"><%= __('menu.user') %></a>
 </li>
 <li>
   <a href="http://github.com/entrylabs/" target="_blank" class="nav-link" itemprop="url">GitHub</a>
 </li>
+<%- partial('partials/language_dropdown') %>
