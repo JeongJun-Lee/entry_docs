@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>/*FONTS*/</style>
+<script>
+  const query = new URLSearchParams(location.search);
+  const ENGINE = query.get('engine');
+  const js = (...paths) => paths.forEach((p) => document.write(`<script src="/${p}"><\/script>`));
+  const lib = 'node_modules/';
+  document.write(`<link rel="stylesheet" href="/${lib}@entrylabs/tool/dist/entry-tool.css"><link rel="stylesheet" href="/${ENGINE}/dist/entry.css">`);
+  // 블록 정의가 엔진을 읽는 순간의 Lang 을 쓰므로 언어 파일을 먼저 합쳐 둔다
+  js(`lang.js?engine=${ENGINE}&lang=${query.get('lang')}`,
+    lib + 'lodash/lodash.min.js', lib + 'react/umd/react.production.min.js', lib + 'react-dom/umd/react-dom.production.min.js',
+    lib + 'preloadjs/lib/preloadjs.min.js', lib + 'easeljs/lib/easeljs.min.js', lib + 'soundjs/lib/soundjs.min.js',
+    lib + 'jquery/jquery.min.js', lib + 'jquery-ui-dist/jquery-ui.min.js', lib + 'velocity-animate/velocity.min.js',
+    lib + 'codemirror/lib/codemirror.js', lib + 'codemirror/addon/hint/show-hint.js',
+    ...['filbert', 'CanvasInput', 'ndgmr.Collision', 'handle', 'bignumber.min'].map((f) => `${ENGINE}/extern/util/${f}.js`));
+</script>
+<script>
+  // 블록 그리기에는 쓰이지 않는 편집기들
+  window.WebFont = { load() {} };
+  window.EntrySoundEditor = { renderSoundEditor() {}, registExportFunction() {}, unmountComponent() {} };
+  window.EntryPaint = { create: () => new Proxy({}, { get: () => () => {} }) };
+  window.EntryVideoLegacy = {};
+  // 엔진은 글자를 굵게 그리면서 폭은 보통 굵기로 잰다. 굵은 폭으로 재야 글자가 옆 칸과 겹치지 않는다.
+  const measure = CanvasRenderingContext2D.prototype.measureText;
+  CanvasRenderingContext2D.prototype.measureText = function (text) {
+    if (this.canvas.id !== 'invisibleCanvas') return measure.call(this, text);
+    const font = this.font;
+    if (!/bold|700/.test(font)) this.font = `bold ${font}`;
+    const result = measure.call(this, text);
+    this.font = font;
+    return result;
+  };
+  js(`${ENGINE}/extern/util/static.js`, lib + '@entrylabs/tool/dist/entry-tool.js');
+</script>
+</head><body style="margin:0;background:transparent">
+<div id="workspace" style="visibility:hidden"></div>
+<div id="stage" style="position:fixed;inset:0;z-index:99999"></div>
+<script>js(`${ENGINE}/dist/entry.min.js`);</script>
+</body></html>

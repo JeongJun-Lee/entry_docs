@@ -16,3 +16,6 @@ public/
 
 _multiconfig.yml
 _config.pages.yml
+
+# 블록 이미지 생성 도구가 내려받는 파일
+tools/block-images/.cache
