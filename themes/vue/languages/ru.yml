@@ -2,6 +2,10 @@ site_description: "Entry Docs — вики для пользователей Ent
 menu:
   user: Вики
   language: Выбор языка
+home:
+  intro: Entry — образовательная платформа, на которой каждый может бесплатно учиться программированию.
+  wiki: Вики для пользователей
+  wiki_description: Вики для тех, кто пользуется Entry.
 search:
   placeholder: Поиск
   recent: Недавние запросы

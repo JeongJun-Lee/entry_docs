@@ -2,6 +2,10 @@ site_description: "Entry Docs - 엔트리 사용자 위키"
 menu:
   user: 사용자 위키
   language: 언어 선택
+home:
+  intro: 엔트리는 누구나 무료로 소프트웨어 교육을 받을 수 있게 개발된 소프트웨어 교육 플랫폼입니다.
+  wiki: 사용자 위키
+  wiki_description: 엔트리 사용자를 위한 위키입니다.
 search:
   placeholder: 검색
   recent: 최근 검색어

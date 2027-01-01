@@ -1,4 +1,4 @@
-<% var isIndex = page.path === 'index.html' %>
+<% var isIndex = isHome(page.path) %>
 <% var lang = pageLang(page.path) %>
 <% var translations = languageLinks(page.path).filter(function (link) { return link.translated }) %>
 <!DOCTYPE html>
@@ -64,7 +64,7 @@
     <body class="<%- isIndex ? '' : 'docs' -%>">
         <div id="mobile-bar" <%- isIndex ? 'class="top"' : '' %>>
             <a class="menu-button"></a>
-            <a class="logo" href="<%- url_for("/") %>"></a>
+            <a class="logo" href="<%- siteHome(pageLang(page.path)) %>"></a>
         </div>
         <%- partial('partials/header') %>
         <% if (!isIndex) { %>

@@ -3,6 +3,10 @@ site_description: "Entry Docs — Entry foydalanuvçilari uçun viki"
 menu:
   user: Viki
   language: Tilni tanlaş
+home:
+  intro: Entry — har kim dasturlaşni bepul örgana oladigan ta’lim platformasi.
+  wiki: Foydalanuvçilar vikisi
+  wiki_description: Entry foydalanuvçilari uçun viki.
 search:
   placeholder: Qidiruv
   recent: Sönggi qidiruvlar

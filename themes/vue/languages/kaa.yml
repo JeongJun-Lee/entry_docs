@@ -3,6 +3,10 @@ site_description: "Entry Docs — Entry paydalanıwshıları ushın viki"
 menu:
   user: Viki
   language: Tildi tańlaw
+home:
+  intro: Entry — hár kim dástúrlewdi biypul úyrene alatuǵın bilimlendiriw platforması.
+  wiki: Paydalanıwshılar vikisi
+  wiki_description: Entry paydalanıwshıları ushın viki.
 search:
   placeholder: Izlew
   recent: Sońǵı izlewler

@@ -1,7 +1,7 @@
 'use strict';
 
 /*
- * 사용자 위키(/user/) 다국어 지원 헬퍼.
+ * 첫 화면(/)과 사용자 위키(/user/) 다국어 지원 헬퍼.
  * 번역 문서는 source/<언어 코드>/user/ 에 한국어 원문과 같은 파일 이름으로 둔다.
  * 언어 목록은 themes/vue/_config.yml 의 languages, 화면 문구는 themes/vue/languages/<언어 코드>.yml 에 있다.
  */
@@ -9,6 +9,7 @@ const fs = require('fs');
 const path = require('path');
 
 const SECTION = 'user/';
+const HOME = 'index.html';
 
 const languages = () => hexo.theme.config.languages || [];
 const defaultLang = () => languages()[0].code;
@@ -25,14 +26,33 @@ function basePath(pagePath) {
   return lang === defaultLang() ? pagePath : pagePath.slice(lang.length + 1);
 }
 
+// 첫 화면은 문서가 아니라 아래 generator 가 만든다. 위키 첫 페이지가 번역된 언어에만 있다.
+function homeOf(lang) {
+  if (lang === defaultLang()) return { path: HOME };
+  return findPage(`${lang}/${SECTION}index.html`) && { path: `${lang}/${HOME}` };
+}
+
+// 한국어 첫 화면(/)은 hexo-generator-index 가 만들고, 여기서는 /<언어 코드>/ 를 만든다
+hexo.extend.generator.register('localized-home', () => languages()
+  .filter(({ code }) => code !== defaultLang() && homeOf(code))
+  .map(({ code }) => ({ path: homeOf(code).path, layout: ['index'], data: {} })));
+
 function translation(pagePath, lang) {
   const base = basePath(pagePath);
+  if (base === HOME) return homeOf(lang);
   return findPage(lang === defaultLang() ? base : `${lang}/${base}`);
 }
 
 hexo.extend.helper.register('pageLang', langOf);
 hexo.extend.helper.register('defaultLang', defaultLang);
 hexo.extend.helper.register('translation', translation);
+hexo.extend.helper.register('isHome', (pagePath) => basePath(pagePath) === HOME);
+
+// 해당 언어의 사이트 첫 화면
+hexo.extend.helper.register('siteHome', function (lang) {
+  const home = homeOf(lang) || homeOf(defaultLang());
+  return this.url_for(`/${home.path.replace(/index\.html$/, '')}`);
+});
 
 // 해당 언어의 위키 첫 페이지. 아직 번역되지 않았으면 한국어 첫 페이지로 보낸다.
 hexo.extend.helper.register('wikiHome', function (lang) {
@@ -40,16 +60,17 @@ hexo.extend.helper.register('wikiHome', function (lang) {
   return this.url_for(`${home === defaultLang() ? '' : `/${home}`}/${SECTION}`);
 });
 
-// 언어 메뉴 항목. 위키 밖이면 빈 배열. 이 문서의 번역이 없는 언어는 그 언어의 첫 페이지로 연결한다.
+// 언어 메뉴 항목. 첫 화면과 위키 밖이면 빈 배열. 이 문서의 번역이 없는 언어는 그 언어의 첫 페이지로 연결한다.
 hexo.extend.helper.register('languageLinks', function (pagePath) {
-  if (!basePath(pagePath).startsWith(SECTION)) return [];
+  const base = basePath(pagePath);
+  if (base !== HOME && !base.startsWith(SECTION)) return [];
   return languages().map(({ code, label }) => {
     const page = translation(pagePath, code);
     const target = page || translation(`${SECTION}index.html`, code);
     return target && {
       code,
       label,
-      url: this.url_for(target.path.replace(/index\.html$/, '')),
+      url: this.url_for(`/${target.path.replace(/index\.html$/, '')}`),
       fullUrl: this.full_url_for(target.path.replace(/index\.html$/, '')),
       translated: !!page,
       current: code === langOf(pagePath),

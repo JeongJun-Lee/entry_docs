@@ -76,38 +76,37 @@ Entry’da tezroq loyiha yaratib körgingiz kelmayaptimi?
 
 
 
-![project_detail](images/screen/project_detail.png)
+## Loyihani işga tuşiriş
+
+<img src="images/window/screen-start.png" alt="screen-start" style="zoom: 50%;" />
+
+Loyihaning bajariliş natijasi loyiha yaratiş ekranining yuqori çap qismidagi bajariliş ekranida körinadi.
+
+«Boşlaş» (시작하기) tugmasini bossangiz, loyiha işga tuşadi. «Töxtatiş» (정지하기) tugmasini bossangiz, loyiha töxtab, boşlanğiç holatiga qaytadi.
+Bajariliş ekranining yuqori qismida tezlikni boşqariş, törni körsatiş va ekranni kattalaştiriş funksiyalaridan foydalaniş mumkin.
+
+Bajariliş ekrani haqida batafsil ma’lumotni «[Bajariliş ekrani](/user/screen.html)» sahifasidan öqing.
 
 
 
-Bu sahifa loyihalar röyxatida loyihani bosganda oçiladi. U loyiha sahifasi deb ataladi.
+## Loyihani saqlaş
 
-Bu yerda bajariliş ekranining örtasidagi tugmani bosib loyihani işga tuşiriş va u haqidagi batafsil ma’lumotni köriş mumkin. 
-Agar loyiha sizniki bölsa, «Yana» tugmasini (<img src="images/screen/project_detail_tooltip.png" alt="project_detail_tooltip" />) bosib, loyiha ma’lumotlarini tahrirlaş, uni öçiriş yoki kimlarga körinişini sozlaş mumkin.
+![header-save-offline](images/window/header-save-offline.png)
 
+Loyiha kompyuteringizga ent formatidagi fayl sifatida saqlanadi. Buning uçun tizimga kiriş şart emas.
 
++ **Saqlaş** (저장하기): birinçi marta saqlaganda fayl joyi va nomini tanlaysiz. Keyingi safar loyiha şu faylning öziga saqlanadi.
++ **Nusxa sifatida saqlaş** (복사본으로 저장하기): asl fayl özgarmaydi, hozirgi loyiha esa yangi faylga saqlanadi.
 
-## Loyihaning bajariliş ekrani
-
-
-
-![project_project-window](images/screen/project_project-window.png)
+Loyiha nomini özgartiriş uçun loyiha yaratiş ekranining yuqori çap qismidagi nom maydonini bosing.
 
 
 
-Bu ekranda loyihaning bajariliş natijasi körinadi.
+## Loyihani oçiş va tahrirlaş
 
-Loyihani işga tuşiriş uçun örtadagi tugmani bosing.
-Loyiha töliq yuklanmagunça bu tugma körinmaydi.
+![header-open-offline](images/window/header-new-import-logout.png)
 
-Bajariliş ekranining pastki qismida turbo rejim (<img src="images/screen/project_boost-mode.png" style="zoom:50%">), törni körsatiş (<img src="images/screen/project_grid.png" style="zoom:50%">) va ekranni kattalaştiriş (<img src="images/screen/project_bigger.png" style="zoom:50%">) funksiyalaridan foydalaniş mumkin. 
+Saqlangan loyihani tahrirlaş uçun «Saqlangan faylni oçiş» (오프라인 작품 불러오기) bandini bosing va kompyuteringizdagi ent faylni tanlang.
+Loyiha yaratiş ekranida oçilgaç, obyekt va bloklarni darhol özgartiriş mumkin.
 
-
-
-## Loyihani tahrirlaş
-
-
-
-«Yana» (<img src="images/screen/project_detail_tooltip.png" alt="project_detail_tooltip" />), söng «Tahrirlaş» (수정하기) tugmasini bosib, loyihaning nomi, toifasi, kimlarga körinişi, tavsifi, foydalaniş yöriqnomasi va izohlarini özgartiriş mumkin.
-
-Loyihaning özini tahrirlaş uçun «Kodni köriş» (코드 보기) tugmasini bosib, loyiha yaratiş ekraniga öting. 
+Boşqa loyihani oçsangiz yoki «Yangidan yaratiş» (새로 만들기) bandini bossangiz, hozir oçiq turgan loyiha yopiladi. Şuning uçun uni avval albatta saqlab qöying.

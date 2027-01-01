@@ -26,4 +26,4 @@
 
 1. `themes/vue/_config.yml`의 `languages`와 `search.suggestions`에 언어를 추가합니다.
 2. `themes/vue/languages/ru.yml`을 `<언어 코드>.yml`로 복사해 번역합니다. Pagefind가 지원하지 않는 언어라면 `uz.yml`처럼 `pagefind` 항목도 넣습니다.
-3. `source/<언어 코드>/user/index.md`를 만듭니다. 첫 페이지가 있어야 언어 메뉴에 나타납니다.
+3. `source/<언어 코드>/user/index.md`를 만듭니다. 첫 페이지가 있어야 언어 메뉴에 나타나고, 사이트 첫 화면(`/<언어 코드>/`)도 만들어집니다. 첫 화면 문구는 언어 파일의 `home`에 있습니다.

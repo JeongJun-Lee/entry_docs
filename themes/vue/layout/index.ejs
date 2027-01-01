@@ -14,10 +14,10 @@
     <div class="right">
       <h2 class="vue">Entry Docs</h2>
       <h1>
-        엔트리는 누구나 무료로 소프트웨어 교육을 받을 수 있게 개발된 소프트웨어 교육 플랫폼입니다.
+        <%= __('home.intro') %>
       </h1>
       <p>
-        <a class="button" href="<%- url_for("/user/") %>">사용자 위키</a>
+        <a class="button" href="<%- wikiHome(pageLang(page.path)) %>"><%= __('home.wiki') %></a>
       </p>
     </div>
   </div>
@@ -26,11 +26,8 @@
 <div id="highlights">
   <div class="inner">
     <div class="point">
-      <h2>사용자 위키</h2>
-      <p>
-        엔트리 사용자를 위한 
-        <br>위키 입니다.
-      </p>
+      <h2><%= __('home.wiki') %></h2>
+      <p><%= __('home.wiki_description') %></p>
     </div>
   </div>
 </div>

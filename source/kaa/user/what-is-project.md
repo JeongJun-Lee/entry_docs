@@ -76,38 +76,37 @@ Entry’de tezirek joybar jaratıp kórgińiz kelmey me?
 
 
 
-![project_detail](images/screen/project_detail.png)
+## Joybardı iske túsiriw
+
+<img src="images/window/screen-start.png" alt="screen-start" style="zoom: 50%;" />
+
+Joybardıń orınlanıw nátiyjesi joybar jaratıw ekranınıń joqarı shep bólimindegi orınlanıw ekranında kórinedi.
+
+«Baslaw» (시작하기) túymesin bassańız, joybar iske túsedi. «Toqtatıw» (정지하기) túymesin bassańız, joybar toqtap, baslanǵısh halına qaytadı.
+Orınlanıw ekranınıń joqarı bóliminde tezlikti basqarıw, tordı kórsetiw hám ekrandı úlkeytiw funkciyalarınan paydalanıw múmkin.
+
+Orınlanıw ekranı haqqında tolıǵıraq «[Orınlanıw ekranı](/user/screen.html)» betinen oqıń.
 
 
 
-Bul bet joybarlar diziminde joybardı basqanda ashıladı. Ol joybar beti dep ataladı.
+## Joybardı saqlaw
 
-Bul jerde orınlanıw ekranınıń ortasındaǵı túymeni basıp joybardı iske túsiriw hám ol haqqında tolıq maǵlıwmattı kóriw múmkin. 
-Eger joybar sizdiki bolsa, «Jáne» túymesin (<img src="images/screen/project_detail_tooltip.png" alt="project_detail_tooltip" />) basıp, joybar maǵlıwmatların ózgertiw, onı óshiriw yamasa kimlerge kórinetuǵının sazlaw múmkin.
+![header-save-offline](images/window/header-save-offline.png)
 
+Joybar kompyuterińizge ent formatındaǵı fayl retinde saqlanadı. Bunıń ushın sistemaǵa kiriw shárt emes.
 
++ **Saqlaw** (저장하기): birinshi ret saqlaǵanda fayldıń ornın hám atın tańlaysız. Keyingi sapar joybar usı fayldıń ózine saqlanadı.
++ **Nusqa retinde saqlaw** (복사본으로 저장하기): dáslepki fayl ózgermeydi, házirgi joybar bolsa jańa faylǵa saqlanadı.
 
-## Joybardıń orınlanıw ekranı
-
-
-
-![project_project-window](images/screen/project_project-window.png)
+Joybardıń atın ózgertiw ushın joybar jaratıw ekranınıń joqarı shep bólimindegi at maydanın basıń.
 
 
 
-Bul ekranda joybardıń orınlanıw nátiyjesi kórinedi.
+## Joybardı ashıw hám ózgertiw
 
-Joybardı iske túsiriw ushın ortadaǵı túymeni basıń.
-Joybar tolıq júklenbegenshe bul túyme kórinbeydi.
+![header-open-offline](images/window/header-new-import-logout.png)
 
-Orınlanıw ekranınıń tómengi bóliminde turbo rejim (<img src="images/screen/project_boost-mode.png" style="zoom:50%">), tordı kórsetiw (<img src="images/screen/project_grid.png" style="zoom:50%">) hám ekrandı úlkeytiw (<img src="images/screen/project_bigger.png" style="zoom:50%">) funkciyalarınan paydalanıw múmkin. 
+Saqlanǵan joybardı ózgertiw ushın «Saqlanǵan fayldı ashıw» (오프라인 작품 불러오기) bándin basıń hám kompyuterińizdegi ent fayldı tańlań.
+Joybar jaratıw ekranında ashılǵannan keyin, obyektler menen bloklardı birden ózgertiw múmkin.
 
-
-
-## Joybardı ózgertiw
-
-
-
-«Jáne» (<img src="images/screen/project_detail_tooltip.png" alt="project_detail_tooltip" />), soń «Ózgertiw» (수정하기) túymesin basıp, joybardıń atı, kategoriyası, kimlerge kórinetuǵını, táriypi, paydalanıw qollanbası hám eskertiwlerin ózgertiw múmkin.
-
-Joybardıń ózin ózgertiw ushın «Kodtı kóriw» (코드 보기) túymesin basıp, joybar jaratıw ekranına ótiń. 
+Basqa joybardı ashsańız yamasa «Jańadan jaratıw» (새로 만들기) bándin bassańız, házir ashıq turǵan joybar jabıladı. Sonlıqtan onı aldın álbette saqlap qoyıń.
