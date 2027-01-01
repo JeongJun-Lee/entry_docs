@@ -59,14 +59,25 @@ Alohida ma’lumotlar şunday jadval şakliga keltirilsa, ulardan ma’noli axbo
 - Katakni tanlaş uçun siçqonçaning çap tugmasini bosing. (Kursor körinadi.)
   Kursor turgan holatda matn kiritsangiz, katak mazmuni darhol özgaradi.  
   <img src="images/popup/load-table-edit_detail-01.png" alt="cell-editing" style="zoom:50%;" />
-- Kursorni köçiriş uçun katakni bosing yoki yönaliş tugmalaridan foydalaning. 
-  Yönaliş tugmalaridan taşqari, Tab va Enter tugmalari bilan ham kataklar orasida yuriş mumkin.
-  Tab öng tomondagi katakka, Enter esa pastdagi katakka ötkazadi. 
-  Tab bilan yurib turib Enter bosilsa, kursor Tab birinçi marta bosilgan katakning ostiga ötadi.
+- Kursorni köçiriş uçun katakni bosing yoki yönaliş tugmalaridan foydalaning.
+  Qatorning eng çetki katagida yönaliş tugmasi bosilsa, kursor oldingi yoki keyingi qatorga ötadi. (← oldingi qatorning oxirgi katagiga, → keyingi qatorning birinçi katagiga ötkazadi.)
+- Katak tanlangan holatda Enter bosilsa, tahrirlaş rejimi yoqiladi va kursor körinadi. Tahrirlab bölib, yana Enter bossangiz, özgariş saqlanadi va pastdagi katakka ötiladi.
+  Eng pastki qatordagi katakni tahrirlab Enter bossangiz, yangi qator avtomatik qöşiladi.
+- Tab öng tomondagi katakka ötkazadi. Tab bilan yurib turib Enter bosilsa, şu katakda darhol tahrirlaş rejimi yoqiladi.
 - Siçqonçaning öng tugmasi bosilsa, kontekst menyusi oçiladi. U yerda katak mazmunini kesiş, nusxalaş, qöyiş va öçiriş mumkin.  
+  Qator yoki ustun qöşilsa, kursor yangi qöşilgan qator yoki ustunga ötadi.  
   <img src="images/popup/load-table-edit_detail-02.png" alt="cell-tooltip" style="zoom:50%;" />
 - Siçqonçani bosib surib, bir neçta katakni birdan tanlaş mumkin. 
+  Shift tugmasini bosib turib yönaliş tugmalarini bosganda ham bir neçta katak tanlanadi. Tanlov ekran çegarasidan çiqsa, jadval avtomatik aylanadi.
   Şunday tanlangan kataklarni kesib yoki nusxalab, boşqa joyga qöyiş mumkin.
+- Quyidagi tezkor tugmalardan foydalaniş mumkin. (Mac’da Ctrl örniga Command)
+  - `Ctrl+C`: nusxalaş
+  - `Ctrl+X`: kesiş
+  - `Ctrl+V`: qöyiş
+  - `Ctrl+Z`: bekor qiliş
+  - `Ctrl+Y` yoki `Ctrl+Shift+Z`: qaytariş
+- Katak mazmunini tahrirlaş, qöyiş, kesiş, qator va ustunlarni qöşiş yoki öçirişni bekor qiliş mumkin. Lekin boşqa jadval oçilsa, bekor qiliş tarixi yöqoladi.
+  Xususiyat nomlari bevosita belgilangan jadvalda qator va ustunlarni qöşiş yoki öçirişni bekor qilib bölmaydi.
 
 
 
@@ -152,7 +163,7 @@ Jadval haqidagi asosiy ma’lumotlar körsatiladigan bölim.
   - **Örtaça**: xususiyatdagi barça qiymatlar yiğindisini ularning soniga böliş natijasi. 
   - **Standart çetlaniş**: xususiyatdagi qiymatlar örtaçadan qançalik uzoqlaşganini körsatadi.
   - **Maksimum**: xususiyat qiymatlari içida eng kattasi.
-  - **Mediana**: xususiyat qiymatlari kattaligi böyiça tartiblanganda, aynan örtada turgan son. Örtaçadan farqli ravişda, qiymatlarning kattaligi emas, faqat tartibi hisobga olinadi.
+  - **Mediana**: xususiyat qiymatlari kattaligi böyiça tartiblanganda, aynan örtada turgan son. Örtaçadan farqli ravişda, qiymatlarning kattaligi emas, faqat tartibi hisobga olinadi. Qiymatlar soni juft bölsa, örtadagi ikki sonning örtaçasi olinadi.
   - **Minimum**: xususiyat qiymatlari içida eng kiçigi.
 - **Diagramma**: jadvalga qöşilgan diagrammalarni bir qaraşda köriş mumkin. 
 

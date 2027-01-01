@@ -7,6 +7,8 @@ category: "작품"
 order: 1
 ---
 
+Bul vikidegi túsindirmeler offlayn versiyaǵa tiykarlanǵan.
+
 Mobil qurılmada shep táreptegi [≡] túymesin bassańız, mazmunı kórsetilgen menyu ashıladı.
 Sizdi qızıqtırǵan temanı házir-aq kórip shıǵıń.  
 

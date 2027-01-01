@@ -59,14 +59,25 @@ Bólek maǵlıwmatlar usınday keste formasına keltirilse, olardan mánili info
 - Ketekti tańlaw ushın tıshqanshanıń shep túymesin basıń. (Kursor kórinedi.)
   Kursor turǵan halatta tekst kirgizseńiz, ketek mazmunı birden ózgeredi.  
   <img src="images/popup/load-table-edit_detail-01.png" alt="cell-editing" style="zoom:50%;" />
-- Kursordı kóshiriw ushın ketekti basıń yamasa baǵıt túymelerinen paydalanıń. 
-  Baǵıt túymelerinen tısqarı, Tab hám Enter túymeleri menen de ketekler arasında júriw múmkin.
-  Tab oń táreptegi ketekke, Enter bolsa tómendegi ketekke ótkeredi. 
-  Tab penen júrip turıp Enter basılsa, kursor Tab birinshi ret basılǵan ketektiń astına ótedi.
+- Kursordı kóshiriw ushın ketekti basıń yamasa baǵıt túymelerinen paydalanıń.
+  Qatardıń eń shettegi keteginde baǵıt túymesi basılsa, kursor aldıńǵı yamasa keyingi qatarǵa ótedi. (← aldıńǵı qatardıń sońǵı ketegine, → keyingi qatardıń birinshi ketegine ótkeredi.)
+- Ketek tańlanǵan halatta Enter basılsa, redaktorlaw rejimi qosıladı hám kursor kórinedi. Redaktorlap bolıp, jáne Enter bassańız, ózgeris saqlanadı hám tómendegi ketekke ótiledi.
+  Eń tómengi qatardaǵı ketekti redaktorlap Enter bassańız, jańa qatar avtomat túrde qosıladı.
+- Tab oń táreptegi ketekke ótkeredi. Tab penen júrip turıp Enter basılsa, usı ketekte birden redaktorlaw rejimi qosıladı.
 - Tıshqanshanıń oń túymesi basılsa, kontekst menyu ashıladı. Ol jerde ketek mazmunın kesiw, kóshirip alıw, qoyıw hám óshiriw múmkin.  
+  Qatar yamasa baǵana qosılsa, kursor jańa qosılǵan qatar yamasa baǵanaǵa ótedi.  
   <img src="images/popup/load-table-edit_detail-02.png" alt="cell-tooltip" style="zoom:50%;" />
 - Tıshqanshanı basıp jıljıtıp, bir neshe ketekti birden tańlaw múmkin. 
+  Shift túymesin basıp turıp baǵıt túymelerin basqanda da bir neshe ketek tańlanadı. Tańlaw ekran shegarasınan shıqsa, keste avtomat túrde aylanadı.
   Usılay tańlanǵan keteklerdi kesip yamasa kóshirip alıp, basqa orınǵa qoyıw múmkin.
+- Tómendegi tez túymelerden paydalanıw múmkin. (Mac’ta Ctrl ornına Command)
+  - `Ctrl+C`: kóshirip alıw
+  - `Ctrl+X`: kesiw
+  - `Ctrl+V`: qoyıw
+  - `Ctrl+Z`: biykar etiw
+  - `Ctrl+Y` yamasa `Ctrl+Shift+Z`: qaytarıw
+- Ketek mazmunın redaktorlaw, qoyıw, kesiw, qatar hám baǵanalardı qosıw yamasa óshiriwdi biykar etiw múmkin. Biraq basqa keste ashılsa, biykar etiw tariyxı joǵaladı.
+  Qásiyet atları tikkeley belgilengen kestede qatar hám baǵanalardı qosıw yamasa óshiriwdi biykar etiwge bolmaydı.
 
 
 
@@ -152,7 +163,7 @@ Keste haqqındaǵı tiykarǵı maǵlıwmatlar kórsetiletuǵın bólim.
   - **Ortasha**: qásiyettegi barlıq mánisler qosındısın olardıń sanına bóliw nátiyjesi. 
   - **Standart awısıw**: qásiyettegi mánisler ortashadan qanshelli uzaqlasqanın kórsetedi.
   - **Maksimum**: qásiyet mánisleri ishinde eń úlkeni.
-  - **Mediana**: qásiyet mánisleri úlkenligi boyınsha tártiplengende, dál ortada turǵan san. Ortashadan ayırmashılıǵı, mánislerdiń úlkenligi emes, tek tártibi esapqa alınadı.
+  - **Mediana**: qásiyet mánisleri úlkenligi boyınsha tártiplengende, dál ortada turǵan san. Ortashadan ayırmashılıǵı, mánislerdiń úlkenligi emes, tek tártibi esapqa alınadı. Mánisler sanı jup bolsa, ortadaǵı eki sannıń ortashası alınadı.
   - **Minimum**: qásiyet mánisleri ishinde eń kishisi.
 - **Diagramma**: kestege qosılǵan diagrammalardı bir qarawda kóriw múmkin. 
 

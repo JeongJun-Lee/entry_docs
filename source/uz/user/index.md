@@ -7,6 +7,8 @@ category: "작품"
 order: 1
 ---
 
+Bu vikidagi tuşuntirişlar oflayn versiyaga asoslangan.
+
 Mobil qurilmada çapdagi [≡] tugmasini bossangiz, mundarija menyusi oçiladi.
 Sizni qiziqtirgan mavzuni hoziroq körib çiqing.  
 
