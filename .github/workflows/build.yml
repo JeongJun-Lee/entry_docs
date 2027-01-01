@@ -4,37 +4,54 @@ on:
   push:
     branches:
       - master  # default branch
+  workflow_dispatch:  # Custom domain 을 바꾼 뒤 다시 배포할 때
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
 
 concurrency:
-  group: pages-${{ github.ref }}
-  cancel-in-progress: true
+  group: pages
+  cancel-in-progress: false
 
 jobs:
   pages:
     runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
     steps:
-      - uses: actions/checkout@v2
+      - uses: actions/checkout@v7
       - name: Use Node.js 24.x
-        uses: actions/setup-node@v5
+        uses: actions/setup-node@v7
         with:
           node-version: '24.x'
-      - name: Cache NPM dependencies
-        uses: actions/cache@v3
-        with:
-          path: node_modules
-          key: ${{ runner.OS }}-node24-npm-cache-${{ hashFiles('package.json') }}
-          restore-keys: |
-            ${{ runner.OS }}-node24-npm-cache-
+          package-manager-cache: false
       - name: Install Dependencies
         run: npm install
+      - name: Read Pages address
+        id: pages
+        uses: actions/configure-pages@v6
+      # 기본 주소는 /entry_docs/ 아래에, Custom domain 은 / 에 게시되므로 주소를 Pages 설정에서 가져온다
+      - name: Set site address
+        env:
+          BASE_URL: ${{ steps.pages.outputs.base_url }}
+          BASE_PATH: ${{ steps.pages.outputs.base_path }}
+        run: |
+          url="https://${BASE_URL#*://}"
+          url="${url%/}"
+          printf 'url: %s\nroot: %s/\nrobotstxt:\n  sitemap: %s/sitemap.xml\n' \
+            "$url" "${BASE_PATH%/}" "$url" > _config.pages.yml
+          cat _config.pages.yml
       - name: Build
-        run: npm run build
+        run: npm run build -- --config _config.yml,_config.pages.yml
       - name: Build search index
         run: npm run search-index
-      - name: Deploy
-        uses: peaceiris/actions-gh-pages@v3
+      - name: Upload site
+        uses: actions/upload-pages-artifact@v5
         with:
-          github_token: ${{ secrets.GITHUB_TOKEN }}
-          publish_dir: ./public
-          publish_branch: gh-pages  # deploying branch
-          cname: docs.playentry.org
+          path: ./public
+      - name: Deploy
+        id: deployment
+        uses: actions/deploy-pages@v5

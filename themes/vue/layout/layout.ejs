@@ -8,26 +8,25 @@
         <meta charset="utf-8">
         <meta name="description" content="<%- __('site_description') %>">
         <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
-        <meta name="naver-site-verification" content="7fccc7599f015b17cda0f00b5575cd2d4c5777fd" />
 
         <% if (lang === defaultLang()) { %>
         <%- autoCanonical(config, page) %>
         <% } else { %>
-        <link rel="canonical" href="<%- config.url + url_for(page.path.replace(/index\.html$/, '')) %>"/>
+        <link rel="canonical" href="<%- full_url_for(page.path.replace(/index\.html$/, '')) %>"/>
         <% } %>
         <% if (translations.length > 1) { translations.forEach(function (link) { %>
-        <link rel="alternate" hreflang="<%- link.code %>" href="<%- config.url + link.url %>">
+        <link rel="alternate" hreflang="<%- link.code %>" href="<%- link.fullUrl %>">
         <% }) } %>
 
         <meta property="og:type" content="article">
         <meta property="og:title" content="<%- page.title ? page.title + ' — ' : '' %>Entry Docs">
         <meta property="og:description" content="<%- page.description ? page.description : __('site_description') %>">
-        <meta property="og:image" content="https://<%- theme.root_domain %>/images/logo.png">
+        <meta property="og:image" content="<%- full_url_for("/images/logo.png") %>">
 
         <meta name="twitter:card" content="summary">
         <meta name="twitter:title" content="<%- page.title ? page.title + ' — ' : '' %>Entry Docs">
         <meta name="twitter:description" content="<%- page.description ? page.description : __('site_description') %>">
-        <meta name="twitter:image" content="https://<%- theme.root_domain %>/images/logo.png">
+        <meta name="twitter:image" content="<%- full_url_for("/images/logo.png") %>">
 
         <link rel="apple-touch-icon" sizes="57x57" href="<%- url_for("/images/icons/apple-icon-57x57.png") %>">
         <link rel="apple-touch-icon" sizes="60x60" href="<%- url_for("/images/icons/apple-icon-60x60.png") %>">
@@ -42,12 +41,12 @@
         <link rel="icon" type="image/png" sizes="32x32" href="<%- url_for("/images/icons/favicon-32x32.png") %>">
         <link rel="icon" type="image/png" sizes="96x96" href="<%- url_for("/images/icons/favicon-96x96.png") %>">
         <link rel="icon" type="image/png" sizes="16x16" href="<%- url_for("/images/icons/favicon-16x16.png") %>">
-        <meta name="msapplication-TileImage" content="/images/icons/ms-icon-144x144.png">
+        <meta name="msapplication-TileImage" content="<%- url_for("/images/icons/ms-icon-144x144.png") %>">
         <meta name="msapplication-TileColor" content="#4fc08d">
         <meta name="theme-color" content="#4fc08d">
 
         <meta name="msapplication-config" content="browserconfig.xml">
-        <link rel="manifest" href="/manifest.json">
+        <link rel="manifest" href="<%- url_for("/manifest.json") %>">
 
         <link href='//fonts.googleapis.com/css?family=Source+Sans+Pro:300,400,600|Roboto Mono' rel='stylesheet' type='text/css'>
         <link href='//fonts.googleapis.com/css?family=Dosis:500' rel='stylesheet' type='text/css'>
@@ -60,16 +59,6 @@
         <!-- this needs to be loaded before guide's inline scripts -->
         <script>window.PAGE_TYPE = "<%- page.type %>"</script>
 
-        <!-- ga -->
-        <script>
-            (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
-            (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
-            m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
-            })(window,document,'script','https://www.google-analytics.com/analytics.js','ga');
-
-            ga('create', 'UA-103554573-1', 'auto');
-            ga('send', 'pageview');
-        </script>
         <%- partial('partials/ld') %>
     </head>
     <body class="<%- isIndex ? '' : 'docs' -%>">

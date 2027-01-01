@@ -50,6 +50,7 @@ hexo.extend.helper.register('languageLinks', function (pagePath) {
       code,
       label,
       url: this.url_for(target.path.replace(/index\.html$/, '')),
+      fullUrl: this.full_url_for(target.path.replace(/index\.html$/, '')),
       translated: !!page,
       current: code === langOf(pagePath),
     };
@@ -75,16 +76,27 @@ hexo.extend.helper.register('pagefindStrings', function () {
 });
 
 /*
+ * 본문의 /로 시작하는 링크와 이미지에 사이트 경로(_config.yml 의 root)를 붙인다.
+ * GitHub Pages 기본 주소처럼 하위 경로(/entry_docs/)에 게시해도 링크가 깨지지 않게 한다.
+ */
+function withRoot(html) {
+  const { root } = hexo.config;
+  if (root === '/') return html;
+  return html.replace(/(<(?:a|img|source|video|iframe)\b[^>]*?\s(?:href|src)=")(\/(?!\/)[^"]*)"/g,
+    (match, before, url) => (url.startsWith(root) ? match : `${before}${root}${url.slice(1)}"`));
+}
+
+/*
  * 번역 문서의 본문에서
  * - images/ 는 같은 언어 폴더에 그 이미지가 있으면 그것을, 없으면 한국어 원문의 이미지를 가리키게 하고
  * - 위키 문서 링크는 번역이 있으면 번역 문서로, 없으면 한국어 원문으로 연결한다.
  */
 hexo.extend.helper.register('localizedContent', function (page) {
   const lang = langOf(page.path);
-  if (lang === defaultLang()) return page.content;
+  if (lang === defaultLang()) return withRoot(page.content);
 
   const siteUrl = hexo.config.url.replace(/\/$/, '');
-  return page.content
+  return withRoot(page.content
     .replace(/(<img[^>]*?\ssrc=")(images\/[^"]+)"/g, (match, before, src) => {
       const local = `${lang}/${SECTION}${src}`;
       const exists = fs.existsSync(path.join(hexo.source_dir, decodeURI(local)));
@@ -96,5 +108,5 @@ hexo.extend.helper.register('localizedContent', function (page) {
       if (!found) return match;
       const target = translation(SECTION + found[1], lang) || { path: SECTION + found[1] };
       return `${before}${this.url_for(target.path)}${hash}"`;
-    });
+    }));
 });

@@ -12,7 +12,7 @@
         <ul style="padding:0">
         <% site.posts.sort('date', -1).limit(10).each(function (post) { %>
             <li>
-                <a href="/<%- post.path %>" class="sidebar-link<%- page.title === post.title ? ' current' : '' %>"><%- post.title %></a>
+                <a href="<%- url_for(post.path) %>" class="sidebar-link<%- page.title === post.title ? ' current' : '' %>"><%- post.title %></a>
             </li>
         <% }) %>
         </ul>
@@ -25,8 +25,8 @@
 </div>
 <div class="footer">
     Caught a mistake or want to contribute to the documentation?
-    <!-- <a href="https://github.com/entrylabs/docs/blob/master/src/<%- page.path.replace(/\.html$/, '.md') %>" target="_blank"> -->
-    <a href="https://github.com/entrylabs/docs/blob/master/source/<%- page.path.replace(/\.html$/, '.md') %>" target="_blank">
+    <!-- <a href="https://github.com/JeongJun-Lee/entry_docs/blob/master/src/<%- page.path.replace(/\.html$/, '.md') %>" target="_blank"> -->
+    <a href="https://github.com/JeongJun-Lee/entry_docs/blob/master/source/<%- page.path.replace(/\.html$/, '.md') %>" target="_blank">
       Edit this page on Github!
     </a>
   </div>

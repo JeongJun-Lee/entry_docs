@@ -46,25 +46,25 @@ Hár bir obyekt tórt túrdegi maǵlıwmattı óz ishine aladı: bloklar, kórin
   Obyekttiń qalay háreket etetuǵının belgileydi.
   Entry’de tekstli kod ornına qollanılatuǵın blok kodlar tap usı jerde jaylasqan.
   Bloklardı jıynawdı álbette «Baslaw» blogınan baslaw kerek (bolmasa bloklar orınlanbaydı). 
-  Bloklar haqqında tolıǵıraq «[Bloklar betshesi](https://docs.playentry.org/user/tab_block.html)» betinen oqıń.
+  Bloklar haqqında tolıǵıraq «[Bloklar betshesi](/user/tab_block.html)» betinen oqıń.
 
 + **Kórinisler**
   Obyekttiń qalay kórinetuǵının belgileydi.
   Bir yamasa bir neshe súwretten turadı hám olardıń tártibin belgilew múmkin.
   Súwretti Entry usınǵan toplamnan tańlaw, 
   fayldan júklew yamasa grafikalıq redaktorda ózińiz sızıw múmkin. 
-  Kórinisler haqqında tolıǵıraq «[Kórinisler betshesi](https://docs.playentry.org/user/tab_shape.html)» betinen oqıń.
+  Kórinisler haqqında tolıǵıraq «[Kórinisler betshesi](/user/tab_shape.html)» betinen oqıń.
 
 + **Sesler**
   Obyekttiń qanday ses shıǵaratuǵının belgileydi.
   Kórinisler sıyaqlı bir yamasa bir neshe audiodan turadı hám olardıń tártibin belgilew múmkin.
   Sesti Entry usınǵan toplamnan tańlaw yamasa audiofayldan júklew múmkin. 
-  Sesler haqqında tolıǵıraq «[Sesler betshesi](https://docs.playentry.org/user/tab_sound.html)» betinen oqıń.
+  Sesler haqqında tolıǵıraq «[Sesler betshesi](/user/tab_sound.html)» betinen oqıń.
 
 + **Qásiyetler**
   Obyekttiń qanday mánislerden paydalanatuǵının belgileydi.
   Qásiyetlerge ózgeriwshiler, dizimler, signallar hám funkciyalar kiredi. Olardıń hámmesi obyekttiń islewi ushın zárúr mánisler haqqındaǵı maǵlıwmatlar.
-  Olardıń hár biri haqqında tolıǵıraq «[Qásiyetler betshesi](https://docs.playentry.org/user/tab_attribute.html)» betinen oqıń. 
+  Olardıń hár biri haqqında tolıǵıraq «[Qásiyetler betshesi](/user/tab_attribute.html)» betinen oqıń. 
 
 
 
