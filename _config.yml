@@ -12,7 +12,8 @@ timezone: Asia/Tokyo
 
 # URL
 ## If your site is put in a subdirectory, set url as 'http://yoursite.com/child' and root as '/child/'
-url: https://docs.playentry.org
+# 로컬 미리보기용 값. 배포할 때는 .github/workflows/build.yml 이 GitHub Pages 에 설정된 주소로 덮어쓴다.
+url: http://localhost:5001
 root: /
 baseurl: /
 permalink: :year/:month/:day/:title/
@@ -112,7 +113,7 @@ robotstxt:
   useragent: "*"
   allow:
     - /
-  sitemap: https://docs.playentry.org/sitemap.xml
+  sitemap: http://localhost:5001/sitemap.xml
 
 nofollow:
   enable: true

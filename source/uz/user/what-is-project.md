@@ -46,25 +46,25 @@ Har bir obyekt tört turdagi ma’lumotni öz içiga oladi: bloklar, körinişla
   Obyekt qanday harakat qilişini belgilaydi.
   Entry’da matnli kod örniga işlatiladigan blok kodlar aynan şu yerda joylaşgan.
   Bloklarni yiğişni albatta «Boşlaş» blokidan boşlaş kerak (aks holda bloklar bajarilmaydi). 
-  Bloklar haqida batafsil ma’lumotni «[Bloklar yorliği](https://docs.playentry.org/user/tab_block.html)» sahifasidan öqing.
+  Bloklar haqida batafsil ma’lumotni «[Bloklar yorliği](/user/tab_block.html)» sahifasidan öqing.
 
 + **Körinişlar**
   Obyekt qanday körinişini belgilaydi.
   Bitta yoki bir neçta rasmdan iborat bölib, ularning tartibini belgilaş mumkin.
   Rasmni Entry taqdim etadigan töplamdan tanlaş, 
   fayldan yuklaş yoki grafik muharrirda özingiz çiziş mumkin. 
-  Körinişlar haqida batafsil ma’lumotni «[Körinişlar yorliği](https://docs.playentry.org/user/tab_shape.html)» sahifasidan öqing.
+  Körinişlar haqida batafsil ma’lumotni «[Körinişlar yorliği](/user/tab_shape.html)» sahifasidan öqing.
 
 + **Tovuşlar**
   Obyekt qanday tovuş çiqarişini belgilaydi.
   Körinişlar kabi bitta yoki bir neçta audiodan iborat bölib, ularning tartibini belgilaş mumkin.
   Tovuşni Entry taqdim etadigan töplamdan tanlaş yoki audiofayldan yuklaş mumkin. 
-  Tovuşlar haqida batafsil ma’lumotni «[Tovuşlar yorliği](https://docs.playentry.org/user/tab_sound.html)» sahifasidan öqing.
+  Tovuşlar haqida batafsil ma’lumotni «[Tovuşlar yorliği](/user/tab_sound.html)» sahifasidan öqing.
 
 + **Xususiyatlar**
   Obyekt qanday qiymatlardan foydalanişini belgilaydi.
   Xususiyatlarga özgaruvçilar, röyxatlar, signallar va funksiyalar kiradi. Ularning hammasi obyekt işlaşi uçun zarur qiymatlar haqidagi ma’lumotlardir.
-  Ularning har biri haqida batafsil ma’lumotni «[Xususiyatlar yorliği](https://docs.playentry.org/user/tab_attribute.html)» sahifasidan öqing. 
+  Ularning har biri haqida batafsil ma’lumotni «[Xususiyatlar yorliği](/user/tab_attribute.html)» sahifasidan öqing. 
 
 
 

@@ -12,6 +12,7 @@ search:
   suggestions: Tavsiya etilgan qidiruvlar
   shortcuts: Tezkor havolalar
 untranslated: Koreys tilidagi sahifa
+unofficial_notice: "Bu Entry rasmiy sayti emas, balki Entry vikisi asosida özgartirilgan va tarjima qilingan nusxadir."
 # 키는 문서의 category 값(한국어)이다
 category:
   작품: Loyihalar

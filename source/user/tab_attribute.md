@@ -242,4 +242,4 @@ order: 9
 
 역삼각형 버튼을 클릭하면 어떤 오브젝트가 이 함수를 사용하는지 확인할 수 있습니다.
 
-함수에 대한 더 자세한 설명은 '[함수 블록](https://docs.playentry.org/user/block_function.html)' 문서를 확인해 주세요.
+함수에 대한 더 자세한 설명은 '[함수 블록](/user/block_function.html)' 문서를 확인해 주세요.

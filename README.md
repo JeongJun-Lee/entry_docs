@@ -1,6 +1,12 @@
 ![README](source/images/entrybot_wiki.png)
 
-https://docs.playentry.org
+[엔트리 위키](https://docs.playentry.org)를 바탕으로 수정하고 번역한 비공식 사본입니다.
+
+## 게시하기
+
+`master`에 병합하면 GitHub Actions가 사이트를 빌드해 GitHub Pages에 올립니다. 저장소 Settings > Pages의 Source가 **GitHub Actions**여야 합니다.
+
+사이트 주소는 Pages 설정에서 가져옵니다. Custom domain을 추가하거나 바꾼 뒤에는 Actions 탭의 **Pages** 워크플로에서 **Run workflow**를 눌러 다시 배포하세요.
 
 ## 사용자 위키 번역하기
 

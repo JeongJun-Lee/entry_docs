@@ -13,3 +13,6 @@ public/
 .DS_Store
 .DS_Store
 .DS_Store
+
+_multiconfig.yml
+_config.pages.yml
