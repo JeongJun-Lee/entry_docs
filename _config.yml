@@ -30,6 +30,15 @@ category_dir: categories
 code_dir: downloads/code
 i18n_dir: :lang
 skip_render:
+# 사이트에 내보내지 않을 문서와 이미지 (source/ 기준 경로, 모든 언어 폴더에 적용). 줄을 지우면 다시 나온다.
+# 확장 카테고리는 오프라인 에디터의 한국어 화면에서만 나오므로 사용자 위키에서 숨긴다.
+# 다시 보이게 할 때는 source/user/tab_block.md 의 카테고리 목록에도 '확장'을 넣는다.
+exclude:
+  - "**/user/block_extn_*.md"
+  - "**/user/images/block-extn-*"
+  - "**/user/images/card/{disaster,disaster-alert,festival,guideline,weather}.png"
+  - "**/user/images/icon/{dropdown-extension,icon-block-element-extension}.png"
+  - "**/user/images/window/extention-select-*"
 
 # Writing
 new_post_name: :title.md # File name of new posts
