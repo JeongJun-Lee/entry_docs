@@ -11,7 +11,7 @@
     <% if (page.type) { %>
       <% if (page.type === 'menu') { %>
         <div id="search-form">
-          <pagefind-modal-trigger id="search-query-menu" placeholder="검색" hide-shortcut></pagefind-modal-trigger>
+          <pagefind-modal-trigger id="search-query-menu" placeholder="<%= __('search.placeholder') %>" hide-shortcut></pagefind-modal-trigger>
         </div>
         <%- partial('partials/toc', { type: 'guide' }) %>
       <% } %>
@@ -19,7 +19,7 @@
     <% if (page.title.trim()) { %>
       <h1><%- page.title %><%- page.type === 'examples' ? ' Example' : '' %></h1>
     <% } %>
-    <%- page.content %>
+    <%- localizedContent(page) %>
     <% if (page.type === 'guide' || page.type==="user") { %>
       <div class="guide-links" data-pagefind-ignore>
         <% site.pages.find({ type: page.type, category: page.category, order: page.order - 1 }).each(function (page) { %>

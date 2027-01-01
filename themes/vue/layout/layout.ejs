@@ -1,23 +1,32 @@
 <% var isIndex = page.path === 'index.html' %>
+<% var lang = pageLang(page.path) %>
+<% var translations = languageLinks(page.path).filter(function (link) { return link.translated }) %>
 <!DOCTYPE html>
-<html lang="ko">
+<html lang="<%- lang %>">
     <head>
         <title><%- page.title ? page.title + ' — ' : '' %>Entry Docs</title>
         <meta charset="utf-8">
-        <meta name="description" content="<%- theme.site_description %>">
+        <meta name="description" content="<%- __('site_description') %>">
         <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
         <meta name="naver-site-verification" content="7fccc7599f015b17cda0f00b5575cd2d4c5777fd" />
 
+        <% if (lang === defaultLang()) { %>
         <%- autoCanonical(config, page) %>
+        <% } else { %>
+        <link rel="canonical" href="<%- config.url + url_for(page.path.replace(/index\.html$/, '')) %>"/>
+        <% } %>
+        <% if (translations.length > 1) { translations.forEach(function (link) { %>
+        <link rel="alternate" hreflang="<%- link.code %>" href="<%- config.url + link.url %>">
+        <% }) } %>
 
         <meta property="og:type" content="article">
         <meta property="og:title" content="<%- page.title ? page.title + ' — ' : '' %>Entry Docs">
-        <meta property="og:description" content="<%- page.description ? page.description : theme.site_description %>">
+        <meta property="og:description" content="<%- page.description ? page.description : __('site_description') %>">
         <meta property="og:image" content="https://<%- theme.root_domain %>/images/logo.png">
 
         <meta name="twitter:card" content="summary">
         <meta name="twitter:title" content="<%- page.title ? page.title + ' — ' : '' %>Entry Docs">
-        <meta name="twitter:description" content="<%- page.description ? page.description : theme.site_description %>">
+        <meta name="twitter:description" content="<%- page.description ? page.description : __('site_description') %>">
         <meta name="twitter:image" content="https://<%- theme.root_domain %>/images/logo.png">
 
         <link rel="apple-touch-icon" sizes="57x57" href="<%- url_for("/images/icons/apple-icon-57x57.png") %>">
@@ -89,7 +98,7 @@
         <!-- 검색: hexo generate 뒤 public/ 을 색인한 Pagefind -->
         <link rel="stylesheet" href="<%- url_for("/pagefind/pagefind-component-ui.css") %>">
         <link rel="stylesheet" href="<%- url_for("/css/search.css") %>">
-        <pagefind-config lang="ko" bundle-path="<%- url_for("/pagefind/") %>"></pagefind-config>
+        <pagefind-config lang="<%- lang %>" bundle-path="<%- url_for("/pagefind/") %>"></pagefind-config>
         <%- partial('partials/search_modal') %>
         <script type="module" src="<%- url_for("/pagefind/pagefind-component-ui.js") %>"></script>
         <script type="module" src="<%- url_for("/js/search-panel.js") %>"></script>

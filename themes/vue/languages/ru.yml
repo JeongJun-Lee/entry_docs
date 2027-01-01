@@ -1,0 +1,19 @@
+site_description: "Entry Docs — вики для пользователей Entry"
+menu:
+  entryjs: Разработка
+  guide: Оборудование
+  user: Вики
+  language: Выбор языка
+search:
+  placeholder: Поиск
+  recent: Недавние запросы
+  remove_recent: "Удалить недавний запрос «{term}»"
+  suggestions: Популярные запросы
+  shortcuts: Быстрые ссылки
+untranslated: Страница на корейском языке
+# 키는 문서의 category 값(한국어)이다
+category:
+  작품: Проекты
+  화면의 구성 요소: Элементы экрана
+  블록: Блоки
+  팝업: Всплывающие окна

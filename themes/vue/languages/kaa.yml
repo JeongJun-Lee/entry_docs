@@ -1,0 +1,44 @@
+# 2016년 라틴 표기(Á, Ǵ, Í/ı, Ń, Ó, Ú, Sh, Ch)를 쓴다
+site_description: "Entry Docs — Entry paydalanıwshıları ushın viki"
+menu:
+  entryjs: Dástúrlew
+  guide: Qurılmalar
+  user: Viki
+  language: Tildi tańlaw
+search:
+  placeholder: Izlew
+  recent: Sońǵı izlewler
+  remove_recent: "«{term}» izlewin óshiriw"
+  suggestions: Usınıs etilgen izlewler
+  shortcuts: Tez siltemeler
+untranslated: Koreys tilindegi bet
+# 키는 문서의 category 값(한국어)이다
+category:
+  작품: Joybarlar
+  화면의 구성 요소: Ekran elementleri
+  블록: Bloklar
+  팝업: Qalqıp shıǵatuǵın aynalar
+# Pagefind 에 없는 언어라 검색창 문구를 직접 넘긴다. 키는 Pagefind 의 번역 키다.
+pagefind:
+  placeholder: Izlew
+  clear_search: Tazalaw
+  load_more: Jáne nátiyjelerdi kórsetiw
+  search_label: Sayttan izlew
+  zero_results: "[SEARCH_TERM] boyınsha nátiyje tabılmadı"
+  many_results: "[SEARCH_TERM] boyınsha [COUNT] nátiyje"
+  one_result: "[SEARCH_TERM] boyınsha [COUNT] nátiyje"
+  total_zero_results: Nátiyje joq
+  total_one_result: "[COUNT] nátiyje"
+  total_many_results: "[COUNT] nátiyje"
+  alt_search: "[SEARCH_TERM] boyınsha nátiyje tabılmadı. Onıń ornına [DIFFERENT_TERM] boyınsha nátiyjeler kórsetilmekte"
+  search_suggestion: "[SEARCH_TERM] boyınsha nátiyje tabılmadı. Tómendegilerdiń birin izlep kóriń:"
+  searching: "[SEARCH_TERM] izlenbekte..."
+  results_label: Izlew nátiyjeleri
+  keyboard_navigate: ótiw
+  keyboard_select: tańlaw
+  keyboard_clear: tazalaw
+  keyboard_close: jabıw
+  keyboard_search: izlew
+  error_search: Izlewde qátelik júz berdi
+  input_hint: Jazıwıńız benen nátiyjeler kórinedi
+  loading: Júklenbekte
