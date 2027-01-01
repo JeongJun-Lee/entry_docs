@@ -39,6 +39,9 @@ exclude:
   - "**/user/images/card/{disaster,disaster-alert,festival,guideline,weather}.png"
   - "**/user/images/icon/{dropdown-extension,icon-block-element-extension}.png"
   - "**/user/images/window/extention-select-*"
+  # 기타(나의 보관함)는 온라인 에디터에만 있는 기능이다.
+  - "**/user/others.md"
+  - "**/user/images/window/{storage-*,block-storage-button,block-add-storage}.png"
 
 # Writing
 new_post_name: :title.md # File name of new posts
