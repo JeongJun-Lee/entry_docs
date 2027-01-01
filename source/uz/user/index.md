@@ -9,7 +9,6 @@ order: 1
 
 Bu vikidagi tuşuntirişlar oflayn versiyaga asoslangan.
 
-Mobil qurilmada çapdagi [≡] tugmasini bossangiz, mundarija menyusi oçiladi.
 Sizni qiziqtirgan mavzuni hoziroq körib çiqing.  
 
 ---
@@ -43,12 +42,9 @@ Entry bloklarini yiğib kod yozayotganda savol tuğilsa,
 istalgan vaqtda şu yerga, Entry vikisiga qayting!
 
 
-P. S. Viki mazmuni böyiça taklif va fikrlaringizni
-sahifa ostidagi izohlarda bemalol yozişingiz mumkin.
-Boşqa foydalanuvçilar uçun Entry vikisiga hissa qöşmoqçi bölsangiz, izoh qoldiring!  
-
 #### 　
 **Viki ustida işlaganlar:**
 
 Kang Min Uk / 강민욱 (Entry faxriy maslahatçisi)  
-Kim Ji Un / 김지은, No Su Bin / 노수빈, Jo Hi Yong / 조희영, Hong Sok Hva / 홍석화 (NAVER Connect jamğarmasi, Entry jamoasi)
+Kim Ji Un / 김지은, No Su Bin / 노수빈, Jo Hi Yong / 조희영, Hong Sok Hva / 홍석화 (NAVER Connect jamğarmasi, Entry jamoasi)  
+Roboticsware
