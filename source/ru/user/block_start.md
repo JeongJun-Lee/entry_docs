@@ -7,7 +7,7 @@ category: "블록"
 order: 11
 ---
 
-## 1. При нажатии кнопки «Начать»
+## 1. При запуске
 
 ![block-start-01](images/block-start-01.png)
 
