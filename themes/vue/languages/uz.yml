@@ -12,6 +12,10 @@ search:
   recent: Sönggi qidiruvlar
   remove_recent: "«{term}» qidiruvini öçiriş"
   suggestions: Tavsiya etilgan qidiruvlar
+pager:
+  label: Oldingi va keyingi sahifalar
+  prev: Oldingi
+  next: Keyingi
 untranslated: Koreys tilidagi sahifa
 unofficial_notice: "Bu Entry rasmiy sayti emas, balki Entry vikisi asosida özgartirilgan va tarjima qilingan nusxadir."
 # 키는 문서의 category 값(한국어)이다

@@ -20,15 +20,16 @@
       <h1><%- page.title %><%- page.type === 'examples' ? ' Example' : '' %></h1>
     <% } %>
     <%- localizedContent(page) %>
-    <% if (page.type === 'guide' || page.type==="user") { %>
-      <div class="guide-links" data-pagefind-ignore>
-        <% site.pages.find({ type: page.type, category: page.category, order: page.order - 1 }).each(function (page) { %>
-          <span>← <a href="<%- url_for(page.path) %>" itemprop="url"><%- page.title %></a></span>
-        <% }) %>
-        <% site.pages.find({ type: page.type, category: page.category, order: page.order + 1 }).each(function (page) { %>
-          <span style="float:right"><a href="<%- url_for(page.path) %>" itemprop="url"><%- page.title %></a> →</span>
-        <% }) %>
-      </div>
+    <% var adjacent = page.type ? adjacentDocs(page) : {} %>
+    <% if (adjacent.prev || adjacent.next) { %>
+      <nav class="guide-links" aria-label="<%= __('pager.label') %>" data-pagefind-ignore>
+        <% if (adjacent.prev) { %>
+          <a class="prev" rel="prev" href="<%- url_for(adjacent.prev.path) %>"><span>← <%= __('pager.prev') %></span><%= adjacent.prev.title %></a>
+        <% } %>
+        <% if (adjacent.next) { %>
+          <a class="next" rel="next" href="<%- url_for(adjacent.next.path) %>"><span><%= __('pager.next') %> →</span><%= adjacent.next.title %></a>
+        <% } %>
+      </nav>
     <% } %>
     <div class="footer" data-pagefind-ignore>
       Caught a mistake or want to contribute to the documentation?

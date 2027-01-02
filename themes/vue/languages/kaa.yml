@@ -12,6 +12,10 @@ search:
   recent: Sońǵı izlewler
   remove_recent: "«{term}» izlewin óshiriw"
   suggestions: Usınıs etilgen izlewler
+pager:
+  label: Aldıńǵı hám keyingi betler
+  prev: Aldıńǵı
+  next: Keyingi
 untranslated: Koreys tilindegi bet
 unofficial_notice: "Bul Entry rásmiy saytı emes, al Entry vikisi tiykarında ózgertilgen hám awdarılǵan nusqa."
 # 키는 문서의 category 값(한국어)이다

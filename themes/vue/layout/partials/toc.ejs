@@ -1,31 +1,23 @@
 <ul class="menu-root">
-    <%
-        function makeList(category) {
-        %>
-            <% type !== 'api' && site.pages.find({type: type, category: category}).sort('order date source').each(function (source) { %>
-                <%
-                    // 목록과 순서는 한국어 원문을 따르고, 번역이 없는 문서는 원문으로 연결한다
-                    if (pageLang(source.path) !== defaultLang()) return;
-                    var p = translation(source.path, lang) || source;
-                    var untranslated = pageLang(p.path) !== lang;
-                %>
-                <% var fileName = p.path.replace(/^.+?\/([\w-]+)\.html/, '$1') %>
-                <% if (type === 'entryjs' || type === 'guide' || type==="userGuide") { %>
-                    <%
-                        if (category != nowCategory) {
-                            nowCategory = category;
-                    %>
-                        <li><h3><%- categoryLabel(category) %></h3></li>
-                    <% } %>
-                <% } %>
-                <li>
-                    <a href="<%- url_for(p.path) %>" class="sidebar-link<%- page.path === p.path ? ' current' : '' %><%- p.is_new ? ' new' : '' %>" itemprop="url"><%- p.title %><% if (untranslated) { %><span class="ko-badge" title="<%= __('untranslated') %>">KO</span><% } %></a>
-                </li>
-            <% }) %>
-        <%
-        }
-    %>
     <% var nowCategory = ''; %>
     <% var lang = pageLang(page.path); %>
-    <% (theme.sidebar_categories || []).forEach(function (category) { makeList(category); }); %>
+    <% docsInOrder(type).forEach(function (source) { %>
+        <%
+            // 목록과 순서는 한국어 원문을 따르고, 번역이 없는 문서는 원문으로 연결한다
+            var p = translation(source.path, lang) || source;
+            var untranslated = pageLang(p.path) !== lang;
+        %>
+        <% var fileName = p.path.replace(/^.+?\/([\w-]+)\.html/, '$1') %>
+        <% if (type === 'entryjs' || type === 'guide' || type==="userGuide") { %>
+            <%
+                if (source.category != nowCategory) {
+                    nowCategory = source.category;
+            %>
+                <li><h3><%- categoryLabel(source.category) %></h3></li>
+            <% } %>
+        <% } %>
+        <li>
+            <a href="<%- url_for(p.path) %>" class="sidebar-link<%- page.path === p.path ? ' current' : '' %><%- p.is_new ? ' new' : '' %>" itemprop="url"><%- p.title %><% if (untranslated) { %><span class="ko-badge" title="<%= __('untranslated') %>">KO</span><% } %></a>
+        </li>
+    <% }) %>
 </ul>

@@ -11,6 +11,10 @@ search:
   recent: Недавние запросы
   remove_recent: "Удалить недавний запрос «{term}»"
   suggestions: Популярные запросы
+pager:
+  label: Предыдущая и следующая страницы
+  prev: Предыдущая
+  next: Следующая
 untranslated: Страница на корейском языке
 unofficial_notice: "Это не официальный сайт Entry, а изменённая и переведённая копия вики Entry."
 # 키는 문서의 category 값(한국어)이다

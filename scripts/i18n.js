@@ -26,6 +26,15 @@ function basePath(pagePath) {
   return lang === defaultLang() ? pagePath : pagePath.slice(lang.length + 1);
 }
 
+// 사이드바와 이전/다음 링크에 쓰는 문서 목록. 순서는 한국어 원문을 따른다.
+function docsInOrder(type) {
+  return (hexo.theme.config.sidebar_categories || []).flatMap((category) => hexo.locals.get('pages')
+    .find({ type, category })
+    .sort('order date source')
+    .filter(({ path: pagePath }) => langOf(pagePath) === defaultLang())
+    .toArray());
+}
+
 // 첫 화면은 문서가 아니라 아래 generator 가 만든다. 위키 첫 페이지가 번역된 언어에만 있다.
 function homeOf(lang) {
   if (lang === defaultLang()) return { path: HOME };
@@ -47,6 +56,15 @@ hexo.extend.helper.register('pageLang', langOf);
 hexo.extend.helper.register('defaultLang', defaultLang);
 hexo.extend.helper.register('translation', translation);
 hexo.extend.helper.register('isHome', (pagePath) => basePath(pagePath) === HOME);
+
+hexo.extend.helper.register('docsInOrder', docsInOrder);
+
+// 사이드바 순서로 앞뒤 문서. 읽던 언어가 바뀌지 않도록 그 언어로 번역되지 않은 문서는 건너뛴다.
+hexo.extend.helper.register('adjacentDocs', (page) => {
+  const docs = docsInOrder(page.type).map((doc) => translation(doc.path, langOf(page.path))).filter(Boolean);
+  const index = docs.findIndex((doc) => doc.path === page.path);
+  return index < 0 ? {} : { prev: docs[index - 1], next: docs[index + 1] };
+});
 
 // 해당 언어의 사이트 첫 화면
 hexo.extend.helper.register('siteHome', function (lang) {
